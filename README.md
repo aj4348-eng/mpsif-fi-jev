@@ -62,9 +62,9 @@ the added value beneath, attribution by decision, and a policy / current / activ
 
 The published copy is encrypted in full (AES-256-GCM, key from the passphrase by PBKDF2 with 1,000,000 rounds) and
 decrypted in the reader's browser. The file sits in a public repo so GitHub Pages can serve it, which means anyone
-can download the ciphertext and guess at it offline. The passphrase Arsh chose is short, so treat the page as
-kept from casual readers, not from a determined one; a long random passphrase would fix that. It lives only in
-the `DASHBOARD_PASSPHRASE` secret and wherever Arsh keeps it. Never commit it, and never publish a `--plain` build.
+can download the ciphertext and guess at it offline. This repo is public, so the book and the daily snapshots can be read here
+without the passphrase; it keeps casual visitors off the page and nothing more. It lives only in
+the `DASHBOARD_PASSPHRASE` secret and with the PM. Never commit it, and never publish a `--plain` build.
 To change the passphrase, set the secret again and run the workflow; the old one stops working at the next build,
 though copies of the old page that someone saved still open with it.
 
@@ -85,7 +85,10 @@ fails and the last good page stays up.
 
 ## Cloud runs (GitHub Actions)
 
-This folder is a private GitHub repo, so the scheduled jobs can run without the Mac being on. The workflows are in `.github/workflows/`:
+This folder is a GitHub repo, so the scheduled jobs can run without the Mac being on. It is public so that the whole
+Investment Committee can read every file, the history and each run. Secrets (mailer URL and token, API keys, the
+dashboard passphrase) are GitHub secrets and are never in the files; `sleeves.json` and the Apps Script mailer stay
+out of the repo through `.gitignore`. The workflows are in `.github/workflows/`:
 
 | Workflow | When (New York time) | What it runs |
 |---|---|---|
