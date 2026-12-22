@@ -9,7 +9,7 @@ Everything on the page comes from files already kept by this project:
   dashboard/feed/views.csv            the Duration Tracker's list of duration views (copied in by hand for now)
 The build never syncs the sheet, never notifies and never writes outside --out.
 The page is published where anyone can fetch it, so the whole page (data, layout and code)
-is encrypted with AES-256-GCM under a key derived from the passphrase (PBKDF2, 600,000 rounds).
+is encrypted with AES-256-GCM under a key derived from the passphrase (PBKDF2, 1,000,000 rounds).
 """
 import argparse
 import base64
@@ -30,7 +30,8 @@ import loss_tracker  # noqa: E402
 from sync_book import hy_fraction  # noqa: E402
 
 NY = ZoneInfo("America/New_York")
-PBKDF2_ROUNDS = 600_000
+PBKDF2_ROUNDS = 1_000_000   # slow on purpose: the passphrase is short, so each guess must cost something
+MIN_PASSPHRASE = 8
 # Single-name bonds carry their team sleeve; targets are set per asset class (same map as book.py).
 GROUP = {"Energy": "us_corporate", "Healthcare": "us_corporate", "Consumer / Retail": "us_corporate",
          "Financials": "us_corporate", "Media & Technology": "us_corporate",
@@ -385,8 +386,8 @@ def main():
         Path(args.data).write_text(json.dumps(data, indent=1))
     if not args.plain:
         passphrase = os.environ.get("DASHBOARD_PASSPHRASE", "").strip()   # the lock page trims what the reader types
-        if len(passphrase) < 20:
-            sys.exit("DASHBOARD_PASSPHRASE is missing or shorter than 20 characters; nothing was written.")
+        if len(passphrase) < MIN_PASSPHRASE:
+            sys.exit(f"DASHBOARD_PASSPHRASE is missing or shorter than {MIN_PASSPHRASE} characters; nothing was written.")
         html = encrypt(html, passphrase)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)

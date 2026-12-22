@@ -52,15 +52,18 @@ Check the reader with `.venv/bin/python tests/test_sync_book.py` (no network). T
 
 `dashboard/build.py` makes one self-contained page for the committee: positions and sleeves against target,
 fund against the Agg, duration and a parallel-shift table, every stop-loss level with the room left, the
-duration views, trades first seen in the sheet, and the rates and spread backdrop. It only reads: `book.json`,
+duration views, trades first seen in the sheet, and the rates and spread backdrop. The layout follows what
+investment committees are usually shown: key takeaways first, performance by period against the benchmark with
+the added value beneath, attribution by decision, and a policy / current / active allocation table. It only reads: `book.json`,
 `reports/snapshots/`, `loss_tracker.run()` (never `--notify`) and `dashboard/feed/views.csv`.
 
     .venv/bin/python dashboard/build.py --out /tmp/preview.html --plain     a plain copy to look at locally
     DASHBOARD_PASSPHRASE=... .venv/bin/python dashboard/build.py --out site/index.html
 
-The published copy is encrypted in full (AES-256-GCM, key from the passphrase by PBKDF2 with 600,000 rounds) and
+The published copy is encrypted in full (AES-256-GCM, key from the passphrase by PBKDF2 with 1,000,000 rounds) and
 decrypted in the reader's browser. The file sits in a public repo so GitHub Pages can serve it, which means anyone
-can download the ciphertext and guess at it offline: the passphrase must be long and random, and it lives only in
+can download the ciphertext and guess at it offline. The passphrase Arsh chose is short, so treat the page as
+kept from casual readers, not from a determined one; a long random passphrase would fix that. It lives only in
 the `DASHBOARD_PASSPHRASE` secret and wherever Arsh keeps it. Never commit it, and never publish a `--plain` build.
 To change the passphrase, set the secret again and run the workflow; the old one stops working at the next build,
 though copies of the old page that someone saved still open with it.

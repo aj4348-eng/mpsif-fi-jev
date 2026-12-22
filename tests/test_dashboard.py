@@ -39,7 +39,7 @@ def test_render_embeds_data_without_letting_it_close_the_script():
 
 def test_main_refuses_to_publish_without_a_real_passphrase(monkeypatch, tmp_path):
     monkeypatch.setattr(build, "collect", lambda: {"meta": {}, "alerts": [], "problems": []})
-    monkeypatch.setenv("DASHBOARD_PASSPHRASE", "too short")
+    monkeypatch.setenv("DASHBOARD_PASSPHRASE", "short")
     monkeypatch.setattr(sys, "argv", ["build.py", "--out", str(tmp_path / "index.html")])
     with pytest.raises(SystemExit):
         build.main()
