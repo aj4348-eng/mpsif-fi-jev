@@ -259,8 +259,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239465/ishares-mbs-etf",
       "shares": 2002.421,
-      "market_value": 181719.71,
-      "price": 90.75
+      "market_value": 181659.63,
+      "price": 90.72
     },
     {
       "symbol": "IEF",
@@ -271,8 +271,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239456/ishares-short-maturity-bond-etf",
       "shares": 675.028,
-      "market_value": 61279.04,
-      "price": 90.78
+      "market_value": 61265.54,
+      "price": 90.76
     },
     {
       "symbol": "TLH",
@@ -283,8 +283,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239453/ishares-10-20-year-treasury-bond-etf",
       "shares": 286.522,
-      "market_value": 27033.35,
-      "price": 94.35
+      "market_value": 27021.89,
+      "price": 94.31
     },
     {
       "symbol": "SHY",
@@ -295,8 +295,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239452/",
       "shares": 1381.199,
-      "market_value": 112015.24,
-      "price": 81.1
+      "market_value": 111973.8,
+      "price": 81.07
     },
     {
       "symbol": "VBIL",
@@ -307,8 +307,8 @@
       "duration_as_of": "10/31/2026",
       "duration_source": "https://fund-docs.vanguard.com/FV042.pdf",
       "shares": 1086.381,
-      "market_value": 81989.17,
-      "price": 75.47
+      "market_value": 81978.31,
+      "price": 75.46
     },
     {
       "symbol": "SPAXX",
@@ -343,8 +343,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf-hyg",
       "shares": 1005.922,
-      "market_value": 76530.54,
-      "price": 76.08
+      "market_value": 76570.77,
+      "price": 76.12
     },
     {
       "symbol": "LQD",
@@ -355,8 +355,8 @@
       "duration_as_of": "12/15/2026",
       "duration_source": "https://www.blackrock.com/us/individual/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf-lqd",
       "shares": 227.461,
-      "market_value": 23426.2,
-      "price": 102.99
+      "market_value": 23410.3,
+      "price": 102.92
     },
     {
       "symbol": "125581GX0",
@@ -473,8 +473,8 @@
       "duration_source": "https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3820.pdf",
       "hy_share_source": "Vanguard VWOB fact sheet (F3820), distribution by credit quality as of 9/30/2026: BB 24.5% + B 13.8% + CCC or lower 3.0%; IG AA 9.5% + A 20.9% + BBB 28.2%",
       "shares": 996.813,
-      "market_value": 62250.97,
-      "price": 62.45
+      "market_value": 62191.16,
+      "price": 62.39
     },
     {
       "symbol": "JAAA",
@@ -502,8 +502,8 @@
       "duration": 1.8,
       "duration_as_of": "11/30/2026",
       "shares": 632.034,
-      "market_value": 31475.29,
-      "price": 49.8
+      "market_value": 31437.37,
+      "price": 49.74
     },
     {
       "symbol": "031162DP2",
@@ -585,7 +585,7 @@
     }
   ],
   "unmapped": [],
-  "synced_at": "2026-12-22T13:51:10",
+  "synced_at": "2026-12-22T18:34:11",
   "stoploss": {
     "_note": "Stop-loss v3 loss thresholds (relative to the Agg, % of the fund). hwm_start = adoption date; losses are measured from the high-water mark since then.",
     "hwm_start": "2026-10-23",
