@@ -585,7 +585,7 @@
     }
   ],
   "unmapped": [],
-  "synced_at": "2026-12-21T21:34:43",
+  "synced_at": "2026-12-21T21:53:39",
   "stoploss": {
     "_note": "Stop-loss v3 loss thresholds (relative to the Agg, % of the fund). hwm_start = adoption date; losses are measured from the high-water mark since then.",
     "hwm_start": "2026-10-23",
