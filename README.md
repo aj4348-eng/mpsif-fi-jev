@@ -62,7 +62,25 @@ Each run commits what it changed (`book.json`, `reports/snapshots/`, the state f
 
 **Proving mode (set up Dec 21, 2026).** The cloud runs cannot send email yet: `SEND_FLAG` is empty in `stop-loss.yml` and `fed-watch.yml`, and the repo has no mailer secrets. The Mac's launchd jobs still do the real work. Until cutover the Mac and the cloud each keep their own state, so do not `git pull` in this folder.
 
-**Cutover, one job at a time.** (1) Commit the Mac's state on top of `origin/main` and push it. (2) Unload that job's launchd agent. (3) For the two jobs that email, add the `MONITOR_MAILER_URL` and `MONITOR_MAILER_TOKEN` secrets and a `SLEEVES_JSON` secret, write `sleeves.json` from it in the workflow, and set `SEND_FLAG: "--send"`. Never have a launchd job and its workflow both able to send: the fund would get each email twice.
+While proving, a red run can mean something fired. With no `sleeves.json` in the cloud, a stop level or a new FOMC statement makes the run fail where the Mac would have emailed. The Mac still sends the real email.
+
+Fed watch has a deadline: the next statement is Jan 27, 2027. A statement is only marked as handled once its email is sent, so in proving mode every run after that would read the feed and call Jev again, six times a day. Cut Fed watch over, or disable its workflow, before then.
+
+**Cutover, one job at a time.**
+
+1. Make the Mac's copy the new state on GitHub. Do not pull or rebase, which conflicts on every state file:
+   ```
+   git fetch origin
+   git reset --soft origin/main
+   git add -A
+   git commit -m "Mac state at cutover"
+   git push origin main
+   ```
+2. Unload that job's launchd agent.
+3. For the two jobs that email: add the `MONITOR_MAILER_URL` and `MONITOR_MAILER_TOKEN` secrets and a `SLEEVES_JSON` secret, write `sleeves.json` from it in the workflow, and set `SEND_FLAG: "--send"`.
+4. Before turning on `--send` for the stop-loss check, drop the address from the "Sent via Apps Script" line in `notify.py`. The workflow appends its output to the tracked `reports/stoploss.log`, so that line would put the members' addresses on GitHub.
+
+Never have a launchd job and its workflow both able to send: the fund would get each email twice.
 
 After cutover, pull before working here or before the Wednesday view runs, and push any hand edit to `securities` in `book.json`, or the cloud sync will not see it.
 
