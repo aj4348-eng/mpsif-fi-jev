@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - name: Is there a statement to read?
@@ -36,7 +36,7 @@ jobs:
           echo "$why"
           case "$why" in *"would check"*) echo "run=yes" >> "$GITHUB_OUTPUT";; esac
           case "$why" in *"no statement day left"*) echo "stale=yes" >> "$GITHUB_OUTPUT";; esac
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         if: steps.gate.outputs.run == 'yes'
         with:
           python-version: "3.11"
