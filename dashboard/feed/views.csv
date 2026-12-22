@@ -1,0 +1,121 @@
+id,title,type,status,issued,opened,closed,owner,dtotal,dk2,dk5,dk10,dk30,dreal,catalyst,kill_criteria,memo
+V001,Target 3.5y: growth absorbs 4% Fed funds and 5% Treasuries,level,closed,2026-10-23,2026-10-23,2026-11-12,Arsh Jain (PM),-2.5,,,,,,CPI Nov 10; FOMC Dec 8-9; funding deadline Dec 11.,Deck level: a 10y drop under 5.0% signals growth worries. Closed below it from Oct 29.,V001.md
+V002,Trim the target to 4.5y and start trading toward it,level,superseded,2026-11-04,,,PM to review and sign,-1.5,,,,,,"Jobs report Nov 6 (consensus about 59-65k, unemployment 4.2%). October CPI Nov 10 (one preview sees core 0.2%). Iran talks and Hormuz. FOMC Dec 8-9.","Do tranche 2 at once if any of these happens. Going past 4.5y needs a new IC vote.
+- 10y closes above 5.05% (the Oct 28 close, the high since Oct 23).
+- Brent front-month futures settle above $105 and talks are reported as broken down.
+- Payrolls above 150k and core CPI at 0.4% or higher.
+
+Cancel tranche 2 and hold near 5.2y if (payrolls are negative OR unemployment reaches 4.4%) AND December hike pricing falls below 50%.
+
+These levels are judgment calls for the IC to challenge.",V002.md
+V003,"Hold the 4.5y target, and sell IEF into bills, not 2y notes",level,live,2026-11-12,2026-11-12,,PM to review and sign,-1.5,,,,,,"30y auction today, about 1:00 PM ET ($25bn), after the presentation. PPI Nov 13 (tranche 1 day). Retail sales and industrial production Nov 17 (tranche 2 day). 20y auction ($16bn) and FOMC minutes Nov 18. 10y TIPS reopening ($19bn) Nov 19. October PCE before the December meeting, date not verified. November jobs Dec 4. FOMC Dec 8-9. November CPI Dec 10. Funding deadline Dec 11. Iran talks and Hormuz shipping.","Do tranche 2 at once (as soon as the limit allows) if either of these happens. Going past 4.5y needs a new IC vote.
+- 10y closes above 5.05% (the Oct 28 close, still the high since Oct 23).
+- Brent front-month futures settle above $105.
+
+Cancel tranche 2 and hold near 5.2y if either of these happens before Nov 17:
+- 10y closes below 4.80% (below the Nov 5 low of 4.84%).
+- Kalshi odds of any December hike fall below 60%.
+
+Return to the IC if any of these happens:
+- 10y trades above 5.15% before tranche 2 is done (the limit, set in yield; the trader converts it to an IEF price from the live quote).
+- Rates drawdown reaches 0.75% (75% of R1).
+- A US-Iran deal is signed and Brent settles below $80: the inflation case weakens, and a longer target would need review.
+
+These levels are judgment calls for the IC to challenge.",V003.md
+V004,"Cut the target a full year to 3.5y: inflation and supply, not risk-off, set the 10y",level,superseded,2026-11-18,,,PM to review and sign,-2.5,,,,,,"20y auction ($16bn, 1:00 PM ET) and October FOMC minutes (2:00 PM ET) today, after issue. 10y TIPS reopening ($19bn) and claims Nov 19 (vote day). Michigan final Nov 20 (tranche 1 day). 2y auction Nov 23, 5y auction and 2y FRN Nov 24, October PCE and 7y auction Nov 25. Market shut Nov 26; Nov 27 early close expected. OPEC+ Nov 29. Tranche 2 Nov 30. November jobs Dec 4. FOMC Dec 8-9. November CPI Dec 10. Funding deadline Dec 11. November PPI Dec 15. Iran and Hormuz shipping.","Do tranche 2 at once (Nov 25 after PCE, before the 7y auction, or as soon as the limit allows) if either of these happens. Going past 3.5y needs a new IC vote.
+- October core PCE (Nov 25) rises 0.3% m/m or more.
+- 10y closes above 5.15% (the Nov 13 close, the highest close since Oct 19).
+
+Cancel tranche 2 and hold near 4.1y if either of these happens before Nov 30:
+- 10y closes below 4.95%.
+- Kalshi odds of any December hike fall below 60%.
+
+Return to the IC if any of these happens:
+- 10y trades above 5.25% before tranche 2 is done (the limit, set in yield; the trader converts it to IEF and TLH prices from the live quote).
+- 10y closes below 4.84% (the Nov 5 low, the low since Oct 1).
+- Rates drawdown reaches 0.75% (75% of R1; about 28bp of rally at -2.5y).
+- HY OAS closes above 4.00% and the 10y falls in the same week: bonds are hedging again, and the hedge test behind this view has failed.
+- Brent front-month futures settle below $80.
+
+These levels are judgment calls for the IC to challenge.",V004.md
+V005,Flip to long: lengthen the target two years to 6.5y as bonds hedge again,level,superseded,2026-11-25,,,PM to review and sign,0.5,,,,,,"After issue today: the 7y auction ($44bn, 11:30 AM ET per Investing.com) and the Beige Book (2:00 PM ET). Market shut Nov 26 for Thanksgiving; Nov 27 closes early at 2:00 PM ET. OPEC+ Nov 29. Tranche 1 Nov 30. ISM manufacturing about Dec 1 (date not verified). November jobs and tranche 2 Dec 4. FOMC Dec 8-9. November CPI Dec 10. Funding deadline Dec 11. November PPI Dec 15. Debt limit could bind by February. Tariff details, the AI equity selloff, and Iran and Hormuz shipping.","Order of precedence: the limit first, then cancel rules, then accelerate rules. Going past 6.5y needs a new IC vote.
+
+Do tranche 2 at once (as soon as the limit allows) if either of these happens:
+- HY OAS closes above 4.00%: risk-off is deepening.
+- The 5y breakeven closes below 2.00% (2.11% on Nov 24).
+
+Cancel tranche 2 and hold near 5.5y if either of these happens before it trades:
+- 10y closes above 5.10%.
+- November payrolls (Dec 4) come in above 150k with unemployment at 4.1% or lower.
+
+Return to the IC if any of these happens:
+- 10y trades below 4.70% before tranche 2 is done (the tranche 2 limit, set in yield; the trader converts it to IEF and TLH prices from the live quote). Tranche 1 is not limited.
+- 10y closes above 5.15% (the Nov 13 close, the high since Oct 19).
+- Rates drawdown reaches 0.75% (the v3 early warning). Before the tranches trade, that is about 16bp of rally. After tranche 2, about 50bp of selloff.
+- The Fed hikes 50bp on Dec 9, or the December dots add hikes in 2027.
+- Brent front-month futures settle above $105.
+
+These levels are judgment calls for the IC to challenge.",V005.md
+V006,Reverse to short: cut the target 1.5 years to 3.0y as the Fed path reprices and bonds stop hedging,level,superseded,2026-12-02,,,PM to review and sign,-3.0,,,,,,"IC Thursday Dec 3, 12:00 PM ET. ADP (+76k) and the yen past 160 on Dec 2. November payrolls Dec 4, 8:30 AM ET (consensus 90k, unemployment 4.1%), then tranche 1. 3y auction Dec 7. 10y auction Dec 8. FOMC Dec 8-9. November CPI Dec 10, 8:30 AM ET, then tranche 2; 30y auction Dec 10, 1:00 PM ET. Funding deadline Dec 11. November PPI Dec 15. Debt limit could bind by February. Hormuz shipping and Iran, Japan yen intervention, the AI equity tape. Forecast scored at the close on Jan 27, 2027 (January FOMC).","Order of precedence: the limit first, then cancel rules, then accelerate rules. Going shorter than 3.0y needs a new IC vote.
+
+Do tranche 2 at once (on the tranche 1 day, as soon as the limit allows) if either of these happens:
+- November payrolls (Dec 4) come in above 150k with unemployment at 4.1% or lower.
+- 10y closes above 5.15% (the Nov 13 close).
+
+Cancel tranche 2 and hold near 3.1y if this happens before it trades:
+- 10y closes below 4.90%.
+
+Return to the IC if any of these happens:
+- November payrolls (Dec 4) below 50k, or unemployment at 4.3% or higher. Neither tranche trades, because tranche 1 adds risk and weak payrolls are the opponent's best evidence.
+- 10y trades above 5.25% before tranche 1 is done, or the 2y above 5.10% before tranche 2 is done (the limits, set in yield; the trader converts them to prices from the live quote).
+- 10y closes below 4.85% (the Nov 25 close; the Nov 5 low was 4.84%). This comes before R1.
+- Rates drawdown reaches 0.75% (the v3 early warning). At -3.0y that is a 10y near 4.78% to 4.82% (estimate), depending on the drawdown once the Treasury feed is back.
+- The Fed holds on Dec 9, or hikes and signals it is the last hike, or the December dots show cuts in 2027.
+- HY OAS closes above 4.00% while the 10y falls in the same week: bonds are hedging again.
+- Brent front-month futures settle below $80.
+
+These levels are judgment calls for the IC to challenge.",V006.md
+V007,"Turn long: raise the target to 6.5y, half a year over the Agg, as jobs and growth roll over and oil falls",level,superseded,2026-12-09,,,PM to review and sign,0.5,,,,,,"FOMC decision today, Dec 9, 2:00 PM ET, with new projections and Chair Warsh's press conference at 2:30 PM. November CPI Dec 10, 8:30 AM ET. 30y auction ($22bn) Dec 10, 1:00 PM ET. IC Thursday Dec 10, 12:00 PM ET. Funding deadline Dec 11; tranche 1 that day after the gate. November PPI Dec 15; tranche 2. December payrolls Jan 8, 2027; tranche 3 on Jan 11. FOMC Jan 27, 2027: the forecast is scored at that close. Also: Hormuz talks and Iran, the AI equity tape (Nvidia's filing), the yen, and Treasury's borrowing room.","Order of precedence: the gate first, then the limit, then return-to-IC rules, then accelerate rules. Going longer than 6.5y needs a new IC vote.
+
+Gate (checked Fri Dec 11, 9:30 AM ET). Nothing trades, and the view returns to the IC, if any of these happened:
+- The Fed hiked 50bp on Dec 9.
+- The median 2027 dot shows two or more hikes after December.
+- November core CPI (Dec 10) rose 0.4% m/m or more.
+
+Do tranche 2 with tranche 1 on Dec 11 (as the limit allows, and only once TLH's duration is fixed) if either of these happens:
+- November core CPI rises 0.2% m/m or less.
+- The Fed signals December is the last hike, or the median 2027 dot shows no hike after December.
+
+Skip tranche 3 and hold near 5.85y if this happens before it trades:
+- December payrolls (Jan 8) above 150k with unemployment at 4.0% or lower.
+
+Return to the IC if any of these happens:
+- The 10y trades below 4.85% before a tranche is done (the limit, set in yield; the trader converts it to prices from the live quote), or closes below 4.85%.
+- The 10y closes above 5.25%. Stop all remaining tranches.
+- The 10y closes above 5.37% (above the 52-week high of 5.365%). The IC considers cutting back to V003's 4.5y.
+- Rates drawdown reaches 0.75% (the v3 early warning). Before tranche 1 that is a rally of about 25bp to 28bp; at the full target, a selloff of about 118bp.
+- Brent front-month futures settle above $100.
+- The 2y closes above 5.00% (a 17bp rise from Dec 8): the market is adding hikes, not removing them.
+
+These levels are judgment calls for the IC to challenge.",V007.md
+V008,"Go longer: raise the target to 7.0y, a full year over the Agg, as inflation and oil break while the Fed hikes into a stall",level,proposed,2026-12-16,,,PM to review and sign,1.0,,,,,,"IC Thursday Dec 17, 12:00 PM ET. Tranche 1 Fri Dec 18. 20y reopening Tue Dec 22 (tranche 2 after the result); 2y FRN and 5y TIPS Dec 23. Markets shut Fri Dec 25. 2y and 5y notes Dec 28, 7y Dec 29. November PCE Dec 23. Markets shut Fri Jan 1. December payrolls Jan 8, 2027. 3y auction Jan 11, 10y Jan 12. December CPI Jan 13, 8:30 AM ET; tranche 3 that morning, before the 30y auction (1:00 PM). December PPI Jan 14. FOMC Jan 27, 2027: the forecast is scored at that close. Also: Iran and Hormuz shipping, the AI equity tape, the yen, and the stopgap to Mar 19.","Order of precedence: the limit first, then return-to-IC rules, then skip rules, then accelerate rules. Going longer than 7.0y needs a new IC vote.
+
+Before tranche 1 (Fri Dec 18, 9:30 AM ET): the PM confirms the jev loss tracker has rerun on the fixed TLH duration and the holdings since Dec 10. Tranche 1 cuts risk, so it does not wait for a market gate.
+
+Do tranche 3 with tranche 2 on Dec 22 (as the limit allows) if either of these happens first:
+- The pack's implied rate after the January meeting falls to 4.25% or lower (4.34% today): the market has taken out about half of the January hike.
+- HY OAS closes above 4.25% (3.85% on Dec 14): risk-off is deepening.
+
+Skip tranche 3 and hold near 6.7y if either of these happens before it trades:
+- December payrolls (Jan 8) above 150k with unemployment at 4.0% or lower.
+- December core CPI (Jan 13, 8:30 AM) rises 0.4% m/m or more.
+
+Return to the IC if any of these happens:
+- The 10y trades below 4.70% before tranche 2 or 3 is done (the limit, set in yield; the trader converts it to prices from the live quote), or closes below 4.70%. Tranche 1 is not limited.
+- The 10y closes above 5.05%. Stop all remaining tranches.
+- The 2y closes above 4.90%: the market is adding hikes.
+- Rates drawdown reaches 0.75% (the v3 early warning). Before tranche 1 that is about 12bp of rally; at the full target, about 28bp of selloff.
+- Brent front-month futures settle above $95.
+- The rerun jev tracker confirms a credit stage at C2 or above: the IC must then pair the credit action with this trade.
+
+These levels are judgment calls for the IC to challenge.",V008.md

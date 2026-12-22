@@ -204,6 +204,7 @@ def run(since: str | None = None, until: str | None = None) -> dict:
 
     rel_w, fund_w, agg_w = [1.0], 1.0, 1.0
     rates_rel = [0.0]
+    fund_curve, agg_curve = [1.0], [1.0]   # daily wealth, kept only for the dashboard's chart
     for prev, day in zip(days, days[1:]):
         hold = holdings_on(prev)
         mv = {p["symbol"]: p["market_value"] for p in hold if usable(p)}
@@ -217,6 +218,8 @@ def run(since: str | None = None, until: str | None = None) -> dict:
         fund_w *= 1 + r_f
         agg_w *= 1 + r_a
         rel_w.append(fund_w / agg_w)
+        fund_curve.append(fund_w)
+        agg_curve.append(agg_w)
 
         y0 = {m: asof(yields[m], prev) for m in YIELDS}
         y1 = {m: asof(yields[m], day) for m in YIELDS}
@@ -258,6 +261,9 @@ def run(since: str | None = None, until: str | None = None) -> dict:
         "unmapped": [p["symbol"] for p in unmapped] if unmapped_share > UNMAPPED_WARN else [],
         "unmapped_share": unmapped_share,
         "trading_days": days,
+        # Cumulative % since the start, one value per trading day. Nothing in the stop logic reads this.
+        "series": {"fund": [(x - 1) * 100 for x in fund_curve], "agg": [(x - 1) * 100 for x in agg_curve],
+                   "relative": [(x - 1) * 100 for x in rel_w], "rates_relative": [x * 100 for x in rates_rel]},
     }
 
 

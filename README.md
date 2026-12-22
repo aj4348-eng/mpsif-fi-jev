@@ -48,6 +48,33 @@ A single-name bond needs a `securities` entry in `book.json` written by hand, be
 
 Check the reader with `.venv/bin/python tests/test_sync_book.py` (no network). The fixture in `tests/fixtures/` is the Tracker tab as of Nov 22, 2026.
 
+## Investment Committee dashboard
+
+`dashboard/build.py` makes one self-contained page for the committee: positions and sleeves against target,
+fund against the Agg, duration and a parallel-shift table, every stop-loss level with the room left, the
+duration views, trades first seen in the sheet, and the rates and spread backdrop. It only reads: `book.json`,
+`reports/snapshots/`, `loss_tracker.run()` (never `--notify`) and `dashboard/feed/views.csv`.
+
+    .venv/bin/python dashboard/build.py --out /tmp/preview.html --plain     a plain copy to look at locally
+    DASHBOARD_PASSPHRASE=... .venv/bin/python dashboard/build.py --out site/index.html
+
+The published copy is encrypted in full (AES-256-GCM, key from the passphrase by PBKDF2 with 600,000 rounds) and
+decrypted in the reader's browser. The file sits in a public repo so GitHub Pages can serve it, which means anyone
+can download the ciphertext and guess at it offline: the passphrase must be long and random, and it lives only in
+the `DASHBOARD_PASSPHRASE` secret and wherever Arsh keeps it. Never commit it, and never publish a `--plain` build.
+To change the passphrase, set the secret again and run the workflow; the old one stops working at the next build,
+though copies of the old page that someone saved still open with it.
+
+The `IC dashboard` workflow rebuilds after every `Book sync` run and force-pushes a single commit to the Pages repo.
+It does nothing until the two secrets and the `DASHBOARD_REPO` variable exist.
+
+- `dashboard/feed/views.csv` is a copy of the Duration Tracker's `data/views.csv`, which is not on GitHub. Copy it
+  in and push after a view is issued, adopted or closed, or the page shows the old status.
+- Positions are as fresh as the holdings sheet. The page shows the sheet's date at the top and flags it past 7 days.
+- Performance uses the loss tracker's series, so it agrees with the stop-loss figures. The weekly recap PDF is
+  computed by the Duration Tracker and can differ by a few basis points.
+- Not on the page because the data is not on file: key rate durations, yield to worst, OAS, ratings.
+
 ## Cloud runs (GitHub Actions)
 
 This folder is a private GitHub repo, so the scheduled jobs can run without the Mac being on. The workflows are in `.github/workflows/`:

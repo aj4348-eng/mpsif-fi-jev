@@ -1,0 +1,75 @@
+name: IC dashboard
+
+# Rebuilds the Investment Committee page after every book sync and publishes it, encrypted, to the public Pages repo.
+# It reads this repo and writes nothing back to it. A failure here never touches the sync, the stop-loss check or the last good page.
+# Needs three settings; until all are present the run builds nothing and says so:
+#   secret   DASHBOARD_PASSPHRASE   what the committee types to open the page (20 characters or more)
+#   secret   DASHBOARD_DEPLOY_KEY   private half of a deploy key with write access to the Pages repo
+#   variable DASHBOARD_REPO         owner/name of the public Pages repo
+
+on:
+  workflow_run:
+    workflows: ["Book sync"]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: dashboard
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: America/New_York
+      DASHBOARD_PASSPHRASE: ${{ secrets.DASHBOARD_PASSPHRASE }}
+      DASHBOARD_DEPLOY_KEY: ${{ secrets.DASHBOARD_DEPLOY_KEY }}
+      DASHBOARD_REPO: ${{ vars.DASHBOARD_REPO }}
+    steps:
+      - name: Check settings
+        id: ready
+        run: |
+          if [ -n "$DASHBOARD_PASSPHRASE" ] && [ -n "$DASHBOARD_DEPLOY_KEY" ] && [ -n "$DASHBOARD_REPO" ]; then
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Dashboard not set up yet (passphrase, deploy key or Pages repo missing). Nothing built."
+          fi
+      - uses: actions/checkout@v7
+        if: steps.ready.outputs.go == 'yes'
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        if: steps.ready.outputs.go == 'yes'
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Build the encrypted page
+        if: steps.ready.outputs.go == 'yes'
+        run: |
+          pip install -q -r requirements.txt
+          python dashboard/build.py --out "$RUNNER_TEMP/site/index.html"
+          # Belt and braces: the published file must be the lock page, with no holdings in the clear.
+          grep -q "const BOX = {" "$RUNNER_TEMP/site/index.html"
+          ! grep -q -e "Treasuries" -e "issuer_ticker" -e "holdings_as_of" "$RUNNER_TEMP/site/index.html"
+      - name: Publish
+        if: steps.ready.outputs.go == 'yes'
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DASHBOARD_DEPLOY_KEY" > ~/.ssh/dashboard_key
+          chmod 600 ~/.ssh/dashboard_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          cd "$RUNNER_TEMP/site"
+          touch .nojekyll
+          printf 'User-agent: *\nDisallow: /\n' > robots.txt
+          git init -q -b main
+          git config user.name "mpsif-fi-bot"
+          git config user.email "mpsif-fi-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Rebuild"
+          # One commit, force-pushed: old encrypted copies do not pile up in the history.
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/dashboard_key -o IdentitiesOnly=yes" git push -q -f "git@github.com:${DASHBOARD_REPO}.git" main
+          rm -f ~/.ssh/dashboard_key
