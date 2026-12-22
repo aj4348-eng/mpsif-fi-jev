@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>MPF Fixed Income monitor</title>
+<title>Private page</title>
 <style>
 :root { color-scheme: light; --paper: #f6f4ee; --ink: #16150f; --ink2: #56544b; --rule: #d8d4c7; --neg: #b3261e; }
 @media (prefers-color-scheme: dark) { :root { color-scheme: dark; --paper: #15140f; --ink: #ecebe4; --ink2: #a9a79d; --rule: #34332b; --neg: #f0817a; } }
@@ -29,9 +29,9 @@ button[disabled] { opacity: .5; cursor: default; }
 </head>
 <body>
 <main>
-  <div class="label">MPF &middot; Michael Price Student Investment Fund &middot; Fixed Income</div>
-  <h1>Investment Committee monitor.</h1>
-  <p>This page is for the Investment Committee. Enter the passphrase you were given to open it.</p>
+  <div class="label">Private page</div>
+  <h1>Enter the passphrase.</h1>
+  <p>This page opens only with the passphrase you were given. Nothing is sent anywhere; it is checked on your device.</p>
   <form id="f" autocomplete="off">
     <label class="f label" for="p">Passphrase</label>
     <input id="p" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required autofocus>
@@ -44,7 +44,7 @@ button[disabled] { opacity: .5; cursor: default; }
 </main>
 <script>
 (() => {
-  const BOX = /*__BOX__*/null, KEY = "mpf-monitor-passphrase";
+  const BOX = /*__BOX__*/null, KEY = "monitor-passphrase";
   const bytes = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0));
   const msg = document.getElementById("msg"), go = document.getElementById("go"), input = document.getElementById("p"), keep = document.getElementById("keep");
   async function open(passphrase) {

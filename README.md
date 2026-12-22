@@ -66,13 +66,18 @@ To change the passphrase, set the secret again and run the workflow; the old one
 though copies of the old page that someone saved still open with it.
 
 The `IC dashboard` workflow rebuilds after every `Book sync` run and force-pushes a single commit to the Pages repo.
-It does nothing until the two secrets and the `DASHBOARD_REPO` variable exist.
+It does nothing until the two secrets and the `DASHBOARD_REPO` variable exist. If prices cannot be fetched the run
+fails and the last good page stays up.
 
 - `dashboard/feed/views.csv` is a copy of the Duration Tracker's `data/views.csv`, which is not on GitHub. Copy it
   in and push after a view is issued, adopted or closed, or the page shows the old status.
 - Positions are as fresh as the holdings sheet. The page shows the sheet's date at the top and flags it past 7 days.
 - Performance uses the loss tracker's series, so it agrees with the stop-loss figures. The weekly recap PDF is
-  computed by the Duration Tracker and can differ by a few basis points.
+  computed by the Duration Tracker and can differ: on Dec 15, 2026 the recap had the fund at +0.65% and this series
+  at +0.56% (the Agg agreed at +1.25%), when the recap still left the 14 bonds out.
+- Single-name bonds are priced from the sheet, so they show no return between sheet updates. The page says so
+  whenever prices run past the sheet's date.
+- The lock screen names nothing: no fund, no school. Anyone can load it; only the passphrase opens it.
 - Not on the page because the data is not on file: key rate durations, yield to worst, OAS, ratings.
 
 ## Cloud runs (GitHub Actions)

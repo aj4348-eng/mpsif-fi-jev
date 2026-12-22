@@ -136,6 +136,9 @@ def stops(book, r, names):
         "positions": [{"name": names.get(p["symbol"], p["symbol"]), "id": p["symbol"], "bucket": p["bucket"], "loss": p["loss_vs_peer"],
                        "l1": p["review"], "l2": p["stop"], "status": p["status"], "since": p["since"]} for p in r["positions"]],
         "left_out": r["unmapped"], "left_out_share": r["unmapped_share"] * 100,
+        # Sleeves the policy sets a level for and the fund holds, but only through funds the tracker has no peer for.
+        "not_measured": [name for name in cfg["sector"] if name not in {s["sleeve"] for s in r["sectors"]}
+                         and any(GROUP.get(name) == GROUP.get(p["sleeve"], p["sleeve"]) for p in book["positions"])],
     }
 
 
@@ -264,6 +267,10 @@ def alerts(d):
     m = d["meta"]
     if m["age_days"] is not None and m["age_days"] > STALE_DAYS:
         add("warn", f"Positions are {m['age_days']} days old (as of {m['holdings_as_of']}). Trades since then are not on this page.")
+    sp = d.get("stale_prices")
+    if sp:
+        add("warn", f"{sp['count']} single-name bonds ({sp['share']:.0f}% of the fund) are still priced as of the sheet's date, so they show no "
+                    f"return since then. Recent performance and the bond stop-loss rows are behind the market until the sheet is updated.")
     st = d.get("stops")
     if st:
         for b in st["budgets"]:
@@ -277,6 +284,8 @@ def alerts(d):
         for p in st["positions"]:
             if p["status"] != "ok":
                 add("bad", f"{p['name']}: {p['status']} ({p['loss']:.2f}% behind its peer).")
+        if st["not_measured"]:
+            add("info", f"{' and '.join(st['not_measured'])} sleeve levels are in the stop-loss policy but are not measured here yet.")
         if st["left_out"]:
             add("warn", f"{len(st['left_out'])} holdings ({st['left_out_share']:.1f}% of the fund) cannot be measured and are left out of the stops.")
     c = d["credit"]
@@ -306,7 +315,7 @@ def collect():
     d = {"meta": {"built_at": now.strftime("%b %-d, %Y %-I:%M %p ET"), "holdings_as_of": book.get("holdings_as_of"),
                   "age_days": (now.date() - held).days if held else None, "synced_at": book.get("synced_at"),
                   "nav": nav, "count": len(rows), "bonds": sum(r["bond"] for r in rows)},
-         "positions": rows, "problems": problems}
+         "positions": rows, "problems": problems, "stale_prices": None}
     d["sleeves"], d["teams"] = sleeves(book, rows)
     d["credit"] = credit(book)
     d["views"] = views_feed(book["agg_duration"])
@@ -317,6 +326,10 @@ def collect():
             raise RuntimeError(r.get("note", "no result"))
         d["stops"] = stops(book, r, names)
         d["performance"] = performance(r)
+        priced = set(r["sheet_priced"])
+        share = sum(x["weight"] for x in rows if x["id"] in priced)
+        if priced and held and r["as_of"] > held.isoformat():
+            d["stale_prices"] = {"count": len(priced), "share": share, "since": held.isoformat(), "through": r["as_of"]}
     except Exception as e:
         d["stops"] = d["performance"] = None
         problems.append(f"Stop-loss and performance figures unavailable ({type(e).__name__}: {str(e)[:80]})")
@@ -362,13 +375,16 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--plain", action="store_true", help="no encryption: a local preview, never for publishing")
     ap.add_argument("--data", help="also write the page's data as JSON here (plain; local checks only)")
+    ap.add_argument("--strict", action="store_true", help="write nothing if the stop-loss figures could not be computed")
     args = ap.parse_args()
     data = collect()
+    if args.strict and not data.get("stops"):
+        sys.exit(f"Stop-loss figures unavailable, so the last published page is kept: {data['problems']}")
     html = render(data)
     if args.data:
         Path(args.data).write_text(json.dumps(data, indent=1))
     if not args.plain:
-        passphrase = os.environ.get("DASHBOARD_PASSPHRASE", "")
+        passphrase = os.environ.get("DASHBOARD_PASSPHRASE", "").strip()   # the lock page trims what the reader types
         if len(passphrase) < 20:
             sys.exit("DASHBOARD_PASSPHRASE is missing or shorter than 20 characters; nothing was written.")
         html = encrypt(html, passphrase)

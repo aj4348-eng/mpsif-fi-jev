@@ -390,6 +390,7 @@ if (P) {
   const sect = section("01", "Performance", `Daily returns on the holdings at each day's weights, from ${dayY(P.start)}. Agg is the AGG ETF. Same series the stop-loss uses.`,
     `The fund is ${f(Math.abs(P.relative_return))} points ${P.relative_return < 0 ? "behind" : "ahead of"} the Agg since ${day(P.start)}.`,
     host,
+    D.stale_prices && $("p", { class: "note", style: "margin-top:4px" }, $("span", { class: "flag" }, "Read with care"), ` ${D.stale_prices.count} single-name bonds (${f(D.stale_prices.share, 0)}% of the fund) are priced from the holdings sheet, last updated ${day(D.stale_prices.since)}. From then to ${day(D.stale_prices.through)} they count as flat, so the fund's recent figures understate how much it moved.`),
     $("div", { class: "mini" },
       $("div", {}, $("div", { class: "label" }, "Since " + day(P.start)), $("div", { class: "v " + cls(P.relative_return) }, pct(P.relative_return)), $("div", { class: "s" }, `Fund ${pct(P.fund_return)} \u00B7 Agg ${pct(P.agg_return)}`)),
       P.month ? $("div", {}, $("div", { class: "label" }, "Last 21 trading days"), $("div", { class: "v " + cls(P.month.relative) }, pct(P.month.relative)), $("div", { class: "s" }, `Fund ${pct(P.month.fund)} \u00B7 Agg ${pct(P.month.agg)}`)) : null,
@@ -481,7 +482,7 @@ if (P) {
 if (ST) {
   const tripped = ST.budgets.filter(b => b.level === "bad").length + ST.sectors.filter(s => s.status !== "ok").length + ST.positions.filter(p => p.status !== "ok").length;
   const worst = [...ST.positions].sort((a, b) => b.loss / b.l1 - a.loss / a.l1)[0];
-  const head = tripped ? `${tripped} stop-loss level${tripped > 1 ? "s have" : " has"} tripped.` : `All ${levelsTotal} stop-loss levels are clear.`;
+  const head = tripped ? `${tripped} stop-loss level${tripped > 1 ? "s have" : " has"} tripped.` : `All ${levelsTotal} measured stop-loss levels are clear.`;
   const budgets = ST.budgets.map(b => {
     const max = b.levels[b.levels.length - 1].level, tr = $("div", { class: "btrack" });
     tr.append($("div", { class: "fill " + (b.level === "ok" ? "" : b.level), style: `width:${Math.max(0, Math.min(1, b.loss / max)) * 100}%` }));
@@ -510,7 +511,8 @@ if (ST) {
     $("p", { class: "note" }, ST.shadow == null ? "The spread cross-check is unavailable this build." :
       `Cross-check on credit: the move in market spreads since the peak would explain a ${f(Math.abs(ST.shadow))}% ${ST.shadow >= 0 ? "loss" : "gain"} (${ST.shadow_status === "ok" ? "no flag" : ST.shadow_status}).` + (sh ? ` Spreads since then: IG ${sg(sh.IG, 0)}bp, HY ${sg(sh.HY, 0)}bp, EM ${sg(sh.EM, 0)}bp.` : "")),
     $("div", { class: "block" }, $("h3", {}, "Team sleeves against their peers"), sectors,
-      $("p", { class: "note" }, "Each sleeve is compared with a mix of LQD and HYG matching its own split, from the day it was first held.")),
+      $("p", { class: "note" }, "Each sleeve is compared with a mix of LQD and HYG matching its own split, from the day it was first held." +
+        (ST.not_measured.length ? ` The policy also sets interim levels for ${ST.not_measured.join(" and ")}. Those sleeves are held through ETFs and are not measured here yet, and ETFs carry no position stop.` : ""))),
     $("div", { class: "block" }, $("h3", {}, "Single-name bonds against their peers"), positions,
       $("p", { class: "note" }, `Investment grade bonds are compared with LQD, high yield with HYG. Bonds are priced from the holdings sheet, so these figures only move when the sheet is updated.` + (worst ? ` Closest to a review: ${worst.name}, ${f(worst.loss)}% behind against a ${f(worst.l1, 0)}% level.` : "")))));
 }

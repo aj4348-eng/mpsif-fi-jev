@@ -51,10 +51,13 @@ jobs:
         if: steps.ready.outputs.go == 'yes'
         run: |
           pip install -q -r requirements.txt
-          python dashboard/build.py --out "$RUNNER_TEMP/site/index.html"
+          python dashboard/build.py --strict --out "$RUNNER_TEMP/site/index.html"
           # Belt and braces: the published file must be the lock page, with no holdings in the clear.
           grep -q "const BOX = {" "$RUNNER_TEMP/site/index.html"
-          ! grep -q -e "Treasuries" -e "issuer_ticker" -e "holdings_as_of" "$RUNNER_TEMP/site/index.html"
+          if grep -q -e "Treasuries" -e "issuer_ticker" -e "holdings_as_of" -e "Investment Fund" "$RUNNER_TEMP/site/index.html"; then
+            echo "::error::The built page has readable fund data in it. Not published."
+            exit 1
+          fi
       - name: Publish
         if: steps.ready.outputs.go == 'yes'
         run: |
