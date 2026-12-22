@@ -222,7 +222,8 @@ footer li + li { margin-top: 4px; }
   .kpis .v { font-size: 24px; } .kpis > div { padding: 14px 12px 12px; }
   .mini { grid-template-columns: minmax(0, 1fr); row-gap: 12px; } .mini > div { border-left: 0; padding-left: 0; }
   .card { padding: 16px 14px 18px; }
-  .scroll > table:not(.fit) { min-width: 620px; }
+  .scroll > table:not(.fit) { min-width: 620px; } .scroll > table.wide1 { min-width: 460px; }
+  .scroll > table:not(.fit):not(.pol):not(.shock):not(.wide1) td:first-child { min-width: 170px; }
   .rowt { grid-template-columns: minmax(0, 1fr) 50px 104px; } .rowt .meter { grid-column: 1 / -1; order: 5; }
   .attr { grid-template-columns: 104px minmax(0, 1fr) 62px; }
   .btrack .lvl { font-size: 10px; }
@@ -373,16 +374,17 @@ function periodBars(host, groups, aria) {
       svg.append(S("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: Math.abs(v) < 1e-9 ? "var(--ink3)" : "var(--rule)" }));
       const t = S("text", { x: m.l - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = pct(v, step < 0.5 ? 2 : 1); svg.append(t);
     }
-    const bar = (x, v, color, tipHtml) => {
+    const tight = W < 520;
+    const bar = (x, v, color, tipHtml, side) => {
       const y0 = Y(0), h = Math.max(2, Math.abs(Y(v) - y0)), r = Math.min(3, h / 2), up = v >= 0, top = up ? y0 - h : y0;
       const d = up ? `M${x} ${y0}V${top + r}q0 ${-r} ${r} ${-r}h${bw - 2 * r}q${r} 0 ${r} ${r}V${y0}Z` : `M${x} ${y0}V${top + h - r}q0 ${r} ${r} ${r}h${bw - 2 * r}q${r} 0 ${r} ${-r}V${y0}Z`;
       const p = S("path", { d, fill: color }); hover(p, tipHtml); svg.append(p);
-      const t = S("text", { x: x + bw / 2, y: up ? top - 6 : top + h + 14, "text-anchor": "middle", class: "val" }); t.textContent = pct(v); svg.append(t);
+      const t = S("text", { x: tight ? (side < 0 ? x + bw : x) : x + bw / 2, y: up ? top - 6 : top + h + 14, "text-anchor": tight ? (side < 0 ? "end" : "start") : "middle", class: "val" }); t.textContent = pct(v); svg.append(t);
     };
     groups.forEach((g, i) => {
       const cx = m.l + gw * (i + 0.5);
       const th = `<span class="t">${esc(g.label)}${g.from ? ", from " + day(g.from) : ""}</span>Fund <b>${pct(g.fund)}</b><br>Agg&nbsp; <b>${pct(g.agg)}</b><br>Added value <b>${pct(g.rel)}</b>`;
-      bar(cx - bw - gap, g.fund, "var(--series)", th); bar(cx + gap, g.agg, "var(--bench)", th);
+      bar(cx - bw - gap, g.fund, "var(--series)", th, -1); bar(cx + gap, g.agg, "var(--bench)", th, 1);
       const t = S("text", { x: cx, y: H - m.b + 20, "text-anchor": "middle", class: "grp" }); t.textContent = W < 520 ? g.short : g.label; svg.append(t);
       const a = S("text", { x: cx, y: H - 12, "text-anchor": "middle", class: "av " + cls(g.rel) }); a.textContent = pct(g.rel); svg.append(a);
     });
@@ -396,7 +398,10 @@ function periodBars(host, groups, aria) {
 const app = document.getElementById("app");
 const M = D.meta, P = D.performance, ST = D.stops, R = D.rates, C = D.credit;
 const levelsTotal = ST ? ST.budgets.reduce((n, b) => n + b.levels.length, 0) + ST.sectors.length * 2 + ST.positions.length * 2 : 0;
-const tripped = ST ? ST.budgets.filter(b => b.level === "bad").length + ST.sectors.filter(s => s.status !== "ok").length + ST.positions.filter(p => p.status !== "ok").length : 0;
+const lvl = s => s === "ok" ? "ok" : /^early/i.test(s) ? "warn" : "bad";
+const lvlText = s => s === "ok" ? "Clear" : /^early/i.test(s) ? "Early warning" : s;
+const tripped = ST ? ST.budgets.filter(b => b.level === "bad").length + ST.sectors.filter(s => lvl(s.status) === "bad").length + ST.positions.filter(p => lvl(p.status) === "bad").length : 0;
+const warned = ST ? ST.budgets.filter(b => b.level === "warn").length + ST.sectors.filter(s => lvl(s.status) === "warn").length + ST.positions.filter(p => lvl(p.status) === "warn").length : 0;
 const asOf = "As of " + (M.holdings_as_of || "date unknown");
 
 /* header */
@@ -407,7 +412,7 @@ app.append($("div", { class: "band" }, $("div", { class: "wrap" },
     M.age_days > 7 && $("span", { class: "pill old" }, `${M.age_days} days old`),
     P && $("span", { class: "pill" }, "Prices through", $("b", {}, dayY(P.as_of))),
     $("span", { class: "pill" }, "Built", $("b", {}, M.built_at))))));
-const links = [["overview", "Overview"], P && ["performance", "Performance"], ["allocation", "Allocation"], ["rates", "Rates"], ST && ["risk", "Risk"], ["views", "Views and trades"], ["holdings", "Holdings"], ["markets", "Markets"]].filter(Boolean);
+const links = [["overview", "Overview"], P && ["performance", "Performance"], ["allocation", "Allocation"], ["rates", "Rates"], ST && ["risk", "Risk"], ["views", "Views and trades"], ["holdings", "Holdings"], (D.market.yields.length || D.market.spreads.length || D.calendar.length) && ["markets", "Markets"]].filter(Boolean);
 app.append($("nav", { "aria-label": "Sections" }, $("div", { class: "wrap" }, links.map(([id, t]) => $("a", { href: "#" + id }, t)))));
 const main = $("main", { class: "wrap" }); app.append(main);
 
@@ -422,7 +427,7 @@ const main = $("main", { class: "wrap" }); app.append(main);
       P ? kpi("Against the Agg", pct(P.relative_return), `Fund ${pct(P.fund_return)}, Agg ${pct(P.agg_return)} since ${day(P.start)}`, cls(P.relative_return)) : kpi("Against the Agg", "n/a", "Unavailable this build"),
       kpi("Duration", f(R.book) + "y", `Agg ${f(R.agg, 1)}y: ${f(Math.abs(R.gap))}y ${R.gap < 0 ? "short" : "long"}`),
       kpi("High yield share", f(C.hy_share, 1) + "%", `of credit; band ${f(C.band[0], 0)} to ${f(C.band[1], 0)}%`),
-      ST ? kpi("Stop-loss", tripped ? `${tripped} tripped` : "All clear", `${levelsTotal} levels measured; ${f(ST.budgets[2].loss)}% off the high`, tripped ? "neg" : "pos") : kpi("Stop-loss", "n/a", "Unavailable this build")));
+      ST ? kpi("Stop-loss", tripped ? `${tripped} tripped` : warned ? `${warned} early warning${warned > 1 ? "s" : ""}` : "All clear", `${levelsTotal} levels measured; ${f(ST.budgets[2].loss)}% off the high`, tripped ? "neg" : warned ? "" : "pos") : kpi("Stop-loss", "n/a", "Unavailable this build")));
   const takes = card("Key takeaways", "What the committee should know before reading on",
     $("ul", { class: "takes" }, (D.alerts.length ? D.alerts : [{ level: "ok", text: "Nothing needs attention." }]).map(a => $("li", {}, $("span", { class: "ico " + a.level, "aria-hidden": "true" }, ICON[a.level]), $("span", {}, a.text)))));
   const scale = Math.max(...D.sleeves.map(s => Math.max(s.actual, s.target || 0))) * 1.1;
@@ -445,7 +450,7 @@ if (P) {
     $("div", { class: "dbar" }, $("div", { class: "zero", style: "left:50%" }), $("div", { class: "seg " + (v < 0 ? "l" : "rr") + (tot ? " tot" : ""), style: v < 0 ? `right:50%;width:${Math.abs(v) / amax * 50}%` : `left:50%;width:${v / amax * 50}%` })),
     $("span", { class: "r " + cls(v) }, pct(v)));
   const legend = () => $("div", { class: "legend" }, $("span", {}, $("i", { class: "sw" }), "MPF Fixed Income"), $("span", {}, $("i", { class: "sw ctx" }), "Bloomberg US Aggregate (AGG)"));
-  const big = Math.abs(P.rates_part) >= Math.abs(P.credit_part) ? ["Duration", P.rates_part] : ["Credit and selection", P.credit_part];
+  const big = Math.abs(P.rates_part) >= Math.abs(P.credit_part) ? ["Rates (duration)", P.rates_part] : ["Credit and other", P.credit_part];
   main.append(sect("performance", "Performance", `Since ${day(P.start)} the fund is ${f(Math.abs(P.relative_return))} points ${P.relative_return < 0 ? "behind" : "ahead of"} the Agg.`,
     D.stale_prices && $("div", { class: "card", style: "border-top-color:var(--warn);margin-bottom:16px;padding:12px 20px;font-size:13.5px" }, $("span", { class: "flag" }, "Read with care"),
       `${D.stale_prices.count} single-name bonds (${f(D.stale_prices.share, 0)}% of the fund) are priced from the holdings sheet, last updated ${day(D.stale_prices.since)}. From then to ${day(D.stale_prices.through)} they count as flat, so recent figures understate how much the fund moved.`),
@@ -551,16 +556,16 @@ if (ST) {
   const sectors = ST.sectors.length ? $("div", { class: "scroll" }, $("table", {},
     $("thead", {}, $("tr", {}, $("th", {}, "Team sleeve"), $("th", { class: "r" }, "Behind peers"), $("th", { style: "width:34%" }, "Room to de-risk"), $("th", { class: "r" }, "Review"), $("th", { class: "r" }, "De-risk"), $("th", { class: "r" }, "Status"))),
     $("tbody", {}, ST.sectors.map(s => $("tr", {}, $("td", {}, s.name, $("span", { class: "id" }, "since " + day(s.since))), $("td", { class: "r" }, f(s.loss) + "%"),
-      $("td", {}, meter(s.loss / s.l2, [s.l1 / s.l2], true, s.status === "ok" ? "" : "bad")), $("td", { class: "r muted" }, f(s.l1, 1) + "%"), $("td", { class: "r muted" }, f(s.l2, 1) + "%"),
-      $("td", { class: "r" }, chip(s.status === "ok" ? "ok" : "bad", s.status === "ok" ? "Clear" : s.status))))))) : $("p", { class: "note" }, "No team sleeves held.");
+      $("td", {}, meter(s.loss / s.l2, [s.l1 / s.l2], true, lvl(s.status) === "ok" ? "" : lvl(s.status))), $("td", { class: "r muted" }, f(s.l1, 1) + "%"), $("td", { class: "r muted" }, f(s.l2, 1) + "%"),
+      $("td", { class: "r" }, chip(lvl(s.status), lvlText(s.status)))))))) : $("p", { class: "note" }, "No team sleeves held.");
   const positions = ST.positions.length ? $("div", { class: "scroll" }, $("table", {},
     $("thead", {}, $("tr", {}, $("th", {}, "Bond"), $("th", {}, "Credit"), $("th", { class: "r" }, "Behind peer"), $("th", { style: "width:32%" }, "Room to the stop"), $("th", { class: "r" }, "Review"), $("th", { class: "r" }, "Stop"), $("th", { class: "r" }, "Status"))),
     $("tbody", {}, [...ST.positions].sort((a, b) => b.loss / b.l1 - a.loss / a.l1).map(p => $("tr", {}, $("td", {}, p.name, $("span", { class: "id" }, p.id + " \u00B7 since " + day(p.since))),
       $("td", {}, $("span", { class: "tag" + (p.bucket === "HY" ? " hy" : "") }, p.bucket)), $("td", { class: "r" }, f(p.loss) + "%"),
-      $("td", {}, meter(p.loss / p.l2, [p.l1 / p.l2], true, p.status === "ok" ? "" : "bad")), $("td", { class: "r muted" }, f(p.l1, 0) + "%"), $("td", { class: "r muted" }, f(p.l2, 0) + "%"),
-      $("td", { class: "r" }, chip(p.status === "ok" ? "ok" : "bad", p.status === "ok" ? "Clear" : p.status))))))) : $("p", { class: "note" }, "No single-name bonds held.");
+      $("td", {}, meter(p.loss / p.l2, [p.l1 / p.l2], true, lvl(p.status) === "ok" ? "" : lvl(p.status))), $("td", { class: "r muted" }, f(p.l1, 0) + "%"), $("td", { class: "r muted" }, f(p.l2, 0) + "%"),
+      $("td", { class: "r" }, chip(lvl(p.status), lvlText(p.status)))))))) : $("p", { class: "note" }, "No single-name bonds held.");
   const sh = ST.spread_change_bp;
-  main.append(sect("risk", "Risk and stop-loss", tripped ? `${tripped} stop-loss level${tripped > 1 ? "s have" : " has"} tripped.` : `All ${levelsTotal} measured stop-loss levels are clear.`,
+  main.append(sect("risk", "Risk and stop-loss", tripped ? `${tripped} stop-loss level${tripped > 1 ? "s have" : " has"} tripped.` : warned ? `No stop has tripped; ${warned} ${warned > 1 ? "are" : "is"} at early warning.` : `All ${levelsTotal} measured stop-loss levels are clear.`,
     card("Loss budgets", `Stop-loss v3. Loss against the Agg from the fund's best day (${dayY(ST.hwm_date)}), through ${dayY(ST.as_of)}`, budgets,
       $("p", { class: "note" }, ST.shadow == null ? "The spread cross-check is unavailable this build." :
         `Cross-check on credit: the move in market spreads since the peak would explain a ${f(Math.abs(ST.shadow))}% ${ST.shadow >= 0 ? "loss" : "gain"} (${ST.shadow_status === "ok" ? "no flag" : ST.shadow_status}).` + (sh ? ` Spreads since then: IG ${sg(sh.IG, 0)}bp, HY ${sg(sh.HY, 0)}bp, EM ${sg(sh.EM, 0)}bp.` : ""))),
@@ -585,8 +590,8 @@ if (ST) {
   const tradeRows = list => list.map(x => $("tr", {}, $("td", { style: "white-space:nowrap" }, day(x.date)), $("td", { class: x.side === "Bought" ? "pos" : "neg", style: "font-weight:600" }, x.side), $("td", {}, x.name, x.bond ? $("span", { class: "id" }, x.id) : null), $("td", { class: "r" }, usd(x.usd))));
   const thead = () => $("thead", {}, $("tr", {}, $("th", {}, "First seen"), $("th", {}, "Side"), $("th", {}, "Holding"), $("th", { class: "r" }, "About")));
   const recent = T.slice(0, 10), rest = T.slice(10);
-  const trades = T.length ? [$("div", { class: "scroll" }, $("table", { class: "fit" }, thead(), $("tbody", {}, tradeRows(recent)))),
-    rest.length ? $("details", {}, $("summary", {}, `Show ${rest.length} earlier trades`), $("div", { class: "scroll" }, $("table", { class: "fit" }, thead(), $("tbody", {}, tradeRows(rest))))) : null] : $("p", { class: "note" }, "No trades on file.");
+  const trades = T.length ? [$("div", { class: "scroll" }, $("table", { class: "wide1" }, thead(), $("tbody", {}, tradeRows(recent)))),
+    rest.length ? $("details", {}, $("summary", {}, `Show ${rest.length} earlier trades`), $("div", { class: "scroll" }, $("table", { class: "wide1" }, thead(), $("tbody", {}, tradeRows(rest))))) : null] : $("p", { class: "note" }, "No trades on file.");
   main.append(sect("views", "Duration view and trades", take,
     H.length > 2 ? card("The fund's duration against each view", "Fund duration by day, with every target the strategist has issued",
       $("div", { class: "legend" }, $("span", {}, $("i", { class: "sw line" }), "Fund duration"), $("span", {}, $("i", { class: "sw sq" }), "Live target"), $("span", {}, $("i", { class: "sw dash" }), "Proposed, not voted"), $("span", {}, $("i", { class: "sw ring" }), "Earlier views")), host,

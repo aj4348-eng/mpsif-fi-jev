@@ -281,10 +281,10 @@ def alerts(d):
             add("warn", f"Credit shadow measure: {st['shadow_status']}.")
         for s in st["sectors"]:
             if s["status"] != "ok":
-                add("bad", f"{s['name']} sleeve: {s['status']} ({s['loss']:.2f}% behind its peer).")
+                add("warn" if s["status"].startswith("early") else "bad", f"{s['name']} sleeve: {s['status']} ({s['loss']:.2f}% behind its peer).")
         for p in st["positions"]:
             if p["status"] != "ok":
-                add("bad", f"{p['name']}: {p['status']} ({p['loss']:.2f}% behind its peer).")
+                add("warn" if p["status"].startswith("early") else "bad", f"{p['name']}: {p['status']} ({p['loss']:.2f}% behind its peer).")
         if st["not_measured"]:
             add("info", f"{' and '.join(st['not_measured'])} sleeve levels are in the stop-loss policy but are not measured here yet.")
         if st["left_out"]:
