@@ -1,0 +1,480 @@
+[
+ {
+  "ticker": "RIG",
+  "company": "Transocean Ltd.",
+  "form": "8-K",
+  "filed": "2026-10-19",
+  "accession": "0001451505-26-000077",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "HY",
+  "positions": [
+   "RIG 8.75% 2030"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1451505/000145150526000077/rig-20261019x8k.htm",
+  "chars": 7065,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "other",
+  "event_confidence": 1.0,
+  "impact": 0.4,
+  "impact_confidence": 0.68,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.02,
+   "debt_funded_acquisition": 0.03,
+   "new_debt": 0.03,
+   "guidance_cut": 0.04,
+   "weaker_results": 0.16,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.02,
+   "kill_0": 0.04,
+   "kill_1": 0.03
+  },
+  "kill_criteria": [
+   "Transocean cannot refinance or extend debt maturing within 18 months",
+   "Rig contract cancellations or backlog decline large enough to threaten liquidity"
+  ],
+  "input_tokens": 3045,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "RIG",
+  "company": "Transocean Ltd.",
+  "form": "8-K",
+  "filed": "2026-10-15",
+  "accession": "0001451505-26-000075",
+  "items": [
+   "1.01",
+   "2.03",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "HY",
+  "positions": [
+   "RIG 8.75% 2030"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1451505/000145150526000075/rig-20261015x8k.htm",
+  "chars": 10157,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [
+   "covenant_issue (credit-positive deal)"
+  ],
+  "item_flags": [],
+  "event_type": "debt_financing",
+  "event_confidence": 1.0,
+  "impact": 0.4,
+  "impact_confidence": 0.67,
+  "nouls": {
+   "covenant_issue": 0.85,
+   "debt_funded_payout_or_lbo": 0.06,
+   "debt_funded_acquisition": 0.12,
+   "new_debt": 0.94,
+   "guidance_cut": 0.04,
+   "weaker_results": 0.15,
+   "liquidity_stress": 0.06,
+   "default_or_distress": 0.03,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.96,
+   "kill_0": 0.14,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Transocean cannot refinance or extend debt maturing within 18 months",
+   "Rig contract cancellations or backlog decline large enough to threaten liquidity"
+  ],
+  "input_tokens": 3707,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CYH",
+  "company": "COMMUNITY HEALTH SYSTEMS INC",
+  "form": "8-K",
+  "filed": "2026-07-22",
+  "accession": "0001193125-26-312454",
+  "items": [
+   "2.02",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "HY",
+  "positions": [
+   "CYH 10.875% 2032"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526312454/cyh-20260722.htm",
+  "chars": 56193,
+  "action": "REVIEW",
+  "hits": [
+   "weaker_results"
+  ],
+  "unsure": [
+   "guidance_cut"
+  ],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 1.71,
+  "impact_confidence": 0.0,
+  "nouls": {
+   "covenant_issue": 0.05,
+   "debt_funded_payout_or_lbo": 0.24,
+   "debt_funded_acquisition": 0.04,
+   "new_debt": 0.12,
+   "guidance_cut": 0.57,
+   "weaker_results": 0.95,
+   "liquidity_stress": 0.12,
+   "default_or_distress": 0.03,
+   "auditor_or_reporting_issue": 0.04,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.94,
+   "kill_0": 0.14,
+   "kill_1": 0.34
+  },
+  "kill_criteria": [
+   "Community Health Systems reports declining same-store admissions together with weaker cash flow",
+   "Hospital divestiture proceeds are not used to repay debt"
+  ],
+  "input_tokens": 16871,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CYH",
+  "company": "COMMUNITY HEALTH SYSTEMS INC",
+  "form": "8-K",
+  "filed": "2026-06-01",
+  "accession": "0001193125-26-251540",
+  "items": [
+   "2.01",
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "HY",
+  "positions": [
+   "CYH 10.875% 2032"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526251540/cyh-20260601.htm",
+  "chars": 19822,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [
+   "kill_1",
+   "weaker_results"
+  ],
+  "item_flags": [],
+  "event_type": "m_and_a",
+  "event_confidence": 1.0,
+  "impact": 1.89,
+  "impact_confidence": 0.58,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.03,
+   "new_debt": 0.05,
+   "guidance_cut": 0.07,
+   "weaker_results": 0.5,
+   "liquidity_stress": 0.06,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.04,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.12,
+   "kill_0": 0.06,
+   "kill_1": 0.62
+  },
+  "kill_criteria": [
+   "Community Health Systems reports declining same-store admissions together with weaker cash flow",
+   "Hospital divestiture proceeds are not used to repay debt"
+  ],
+  "input_tokens": 6557,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CVS",
+  "company": "CVS HEALTH Corp",
+  "form": "8-K",
+  "filed": "2026-08-17",
+  "accession": "0001193125-26-354096",
+  "items": [
+   "5.02",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "IG",
+  "positions": [
+   "CVS 5.0% 2029"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312526354096/d129035d8k.htm",
+  "chars": 8411,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [
+   "5.02 officer or director change"
+  ],
+  "event_type": "leadership_change",
+  "event_confidence": 1.0,
+  "impact": 1.06,
+  "impact_confidence": 0.93,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.02,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.1,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.01,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.04,
+   "credit_positive_deleveraging": 0.08,
+   "kill_0": 0.05
+  },
+  "kill_criteria": [
+   "CVS abandons deleveraging toward its target leverage or funds a large acquisition with debt"
+  ],
+  "input_tokens": 3215,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CVS",
+  "company": "CVS HEALTH Corp",
+  "form": "8-K",
+  "filed": "2026-08-05",
+  "accession": "0000064803-26-000097",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "IG",
+  "positions": [
+   "CVS 5.0% 2029"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000097/cvs-20260805.htm",
+  "chars": 46757,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 0.13,
+  "impact_confidence": 0.9,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.28,
+   "debt_funded_acquisition": 0.04,
+   "new_debt": 0.09,
+   "guidance_cut": 0.02,
+   "weaker_results": 0.03,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.04,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.72,
+   "kill_0": 0.09
+  },
+  "kill_criteria": [
+   "CVS abandons deleveraging toward its target leverage or funds a large acquisition with debt"
+  ],
+  "input_tokens": 15705,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CHTR",
+  "company": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "form": "8-K",
+  "filed": "2026-10-19",
+  "accession": "0001091667-26-000060",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "HY",
+  "positions": [
+   "CHTR 5.375% 2029"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000060/chtr-20261019.htm",
+  "chars": 1331,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "other",
+  "event_confidence": 0.43,
+  "impact": 1.09,
+  "impact_confidence": 0.93,
+  "nouls": {
+   "covenant_issue": 0.06,
+   "debt_funded_payout_or_lbo": 0.08,
+   "debt_funded_acquisition": 0.07,
+   "new_debt": 0.08,
+   "guidance_cut": 0.06,
+   "weaker_results": 0.26,
+   "liquidity_stress": 0.04,
+   "default_or_distress": 0.04,
+   "auditor_or_reporting_issue": 0.05,
+   "senior_exec_departure": 0.1,
+   "credit_positive_deleveraging": 0.06,
+   "kill_0": 0.03,
+   "kill_1": 0.05
+  },
+  "kill_criteria": [
+   "Charter reports accelerating broadband subscriber losses",
+   "Charter raises its leverage target or adds debt for buybacks above its target range"
+  ],
+  "input_tokens": 1714,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CHTR",
+  "company": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "form": "8-K",
+  "filed": "2026-10-13",
+  "accession": "0001140361-26-039336",
+  "items": [
+   "5.02",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "HY",
+  "positions": [
+   "CHTR 5.375% 2029"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1091667/000114036126039336/ef20083641_8k.htm",
+  "chars": 4871,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [
+   "5.02 officer or director change"
+  ],
+  "event_type": "leadership_change",
+  "event_confidence": 1.0,
+  "impact": 1.17,
+  "impact_confidence": 0.86,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.04,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.13,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.05,
+   "credit_positive_deleveraging": 0.03,
+   "kill_0": 0.03,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Charter reports accelerating broadband subscriber losses",
+   "Charter raises its leverage target or adds debt for buybacks above its target range"
+  ],
+  "input_tokens": 2730,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "PBR",
+  "company": "PETROBRAS - PETROLEO BRASILEIRO SA",
+  "form": "6-K",
+  "filed": "2026-10-14",
+  "accession": "0001292814-26-004920",
+  "items": [],
+  "sleeve": "EM",
+  "bucket": "HY",
+  "positions": [
+   "PBR 5.6% 2030"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426004920/pbr20261013_6k2.htm",
+  "chars": 3485,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "other",
+  "event_confidence": 0.9,
+  "impact": 0.69,
+  "impact_confidence": 0.61,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.02,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.03,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.16,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.03,
+   "kill_0": 0.29,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Brazil's government pushes Petrobras into fuel-price controls or non-commercial investment that weakens cash flow",
+   "Petrobras raises capex or dividends enough to push leverage above its debt target"
+  ],
+  "input_tokens": 2408,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "PBR",
+  "company": "PETROBRAS - PETROLEO BRASILEIRO SA",
+  "form": "6-K",
+  "filed": "2026-10-14",
+  "accession": "0001292814-26-004918",
+  "items": [],
+  "sleeve": "EM",
+  "bucket": "HY",
+  "positions": [
+   "PBR 5.6% 2030"
+  ],
+  "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426004918/pbr20261013_6k1.htm",
+  "chars": 3196,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 0.9,
+  "impact": 1.0,
+  "impact_confidence": 1.0,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.02,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.03,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.2,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.01,
+   "credit_positive_deleveraging": 0.02,
+   "kill_0": 0.03,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Brazil's government pushes Petrobras into fuel-price controls or non-commercial investment that weakens cash flow",
+   "Petrobras raises capex or dividends enough to push leverage above its debt target"
+  ],
+  "input_tokens": 2357,
+  "model": "typesafe/jev-1.14-20261014"
+ }
+]

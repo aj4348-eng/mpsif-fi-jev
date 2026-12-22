@@ -1,0 +1,83 @@
+{
+ "date": "2026-11-18",
+ "taken_at": "2026-11-18T23:44:24",
+ "positions": [
+  {
+   "symbol": "LQD",
+   "shares": 1534.216,
+   "market_value": 158254.38,
+   "price": 103.15,
+   "avg_cost": 102.92
+  },
+  {
+   "symbol": "HYG",
+   "shares": 2030.924,
+   "market_value": 155670.32,
+   "price": 76.65,
+   "avg_cost": 77.27
+  },
+  {
+   "symbol": "MBB",
+   "shares": 2002.421,
+   "market_value": 182120.19,
+   "price": 90.95,
+   "avg_cost": 89.76
+  },
+  {
+   "symbol": "JAAA",
+   "shares": 1244.664,
+   "market_value": 62992.45,
+   "price": 50.61,
+   "avg_cost": 50.55
+  },
+  {
+   "symbol": "IEF",
+   "shares": 675.028,
+   "market_value": 61204.79,
+   "price": 90.67,
+   "avg_cost": 89.42
+  },
+  {
+   "symbol": "TLH",
+   "shares": 286.522,
+   "market_value": 27056.27,
+   "price": 94.43,
+   "avg_cost": 92.22
+  },
+  {
+   "symbol": "SHY",
+   "shares": 1381.199,
+   "market_value": 112346.73,
+   "price": 81.34,
+   "avg_cost": 81.28
+  },
+  {
+   "symbol": "VWOB",
+   "shares": 996.813,
+   "market_value": 62859.03,
+   "price": 63.06,
+   "avg_cost": 64.01
+  },
+  {
+   "symbol": "SPAXX",
+   "shares": 3776.4,
+   "market_value": 3776.4,
+   "price": 1.0,
+   "avg_cost": 1.0
+  },
+  {
+   "symbol": "VBIL",
+   "shares": 1086.381,
+   "market_value": 82195.59,
+   "price": 75.66,
+   "avg_cost": 75.63
+  },
+  {
+   "symbol": "PENDING ACTIVITY",
+   "shares": -1.75,
+   "market_value": -1.75,
+   "price": 1.0,
+   "avg_cost": 1.0
+  }
+ ]
+}

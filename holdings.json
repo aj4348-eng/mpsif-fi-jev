@@ -1,0 +1,114 @@
+{
+  "_note": "Watchlist of candidate issuers for the sector and EM sleeves. The fund's actual book (book.json) holds ETFs only, so these are not current positions. One IG and one HY-leaning name per U.S. corporate sleeve, plus two EM 6-K filers. kill_criteria would come from each pitch (stop-loss policy section 6).",
+  "holdings": [
+    {
+      "ticker": "OXY",
+      "sleeve": "Energy",
+      "bucket": "IG",
+      "kill_criteria": [
+        "Oxy announces a debt-funded acquisition or a cut to its debt-reduction target"
+      ]
+    },
+    {
+      "ticker": "RIG",
+      "sleeve": "Energy",
+      "bucket": "HY",
+      "kill_criteria": [
+        "Transocean cannot refinance or extend debt maturing within 18 months",
+        "Rig contract cancellations or backlog decline large enough to threaten liquidity"
+      ]
+    },
+    {
+      "ticker": "CVS",
+      "sleeve": "Healthcare",
+      "bucket": "IG",
+      "kill_criteria": [
+        "CVS abandons deleveraging toward its target leverage or funds a large acquisition with debt"
+      ]
+    },
+    {
+      "ticker": "CYH",
+      "sleeve": "Healthcare",
+      "bucket": "HY",
+      "kill_criteria": [
+        "Community Health Systems reports declining same-store admissions together with weaker cash flow",
+        "Hospital divestiture proceeds are not used to repay debt"
+      ]
+    },
+    {
+      "ticker": "TGT",
+      "sleeve": "Consumer / Retail",
+      "bucket": "IG",
+      "kill_criteria": [
+        "Target cuts full-year guidance because of weaker comparable sales"
+      ]
+    },
+    {
+      "ticker": "M",
+      "sleeve": "Consumer / Retail",
+      "bucket": "HY",
+      "kill_criteria": [
+        "Macy's pursues a leveraged buyout or sale-leaseback that adds debt",
+        "Macy's lowers full-year sales or margin guidance"
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "sleeve": "Financials",
+      "bucket": "IG",
+      "kill_criteria": [
+        "JPMorgan reports a sharp rise in credit card charge-offs or a large unexpected loss"
+      ]
+    },
+    {
+      "ticker": "OMF",
+      "sleeve": "Financials",
+      "bucket": "HY",
+      "kill_criteria": [
+        "OneMain reports rising net charge-offs or delinquencies above its guidance range",
+        "OneMain loses access to funding or its warehouse facilities are reduced"
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "sleeve": "Media & Technology",
+      "bucket": "IG",
+      "kill_criteria": [
+        "Oracle issues large amounts of new debt to fund data-center capex or buybacks, raising leverage"
+      ]
+    },
+    {
+      "ticker": "CHTR",
+      "sleeve": "Media & Technology",
+      "bucket": "HY",
+      "kill_criteria": [
+        "Charter reports accelerating broadband subscriber losses",
+        "Charter raises its leverage target or adds debt for buybacks above its target range"
+      ]
+    },
+    {
+      "ticker": "PBR",
+      "sleeve": "EM",
+      "bucket": "HY",
+      "forms": [
+        "6-K"
+      ],
+      "kill_criteria": [
+        "Brazil's government pushes Petrobras into fuel-price controls or non-commercial investment that weakens cash flow",
+        "Petrobras raises capex or dividends enough to push leverage above its debt target"
+      ]
+    },
+    {
+      "ticker": "AMX",
+      "sleeve": "EM",
+      "bucket": "IG",
+      "forms": [
+        "6-K"
+      ],
+      "kill_criteria": [
+        "America Movil funds a large acquisition with debt, raising leverage materially",
+        "Regulators in Mexico impose measures that cut America Movil's revenue or force asset separation"
+      ]
+    }
+  ]
+}

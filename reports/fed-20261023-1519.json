@@ -1,0 +1,47 @@
+[
+ {
+  "date": "2026-09-16",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+  "decision": "hike",
+  "stance": 3.42,
+  "stance_conf": 0.51,
+  "shift": "more_hawkish",
+  "shift_conf": 0.98,
+  "inflation_concern": 0.94,
+  "labor_weakening": 0.02,
+  "growth_slowing": 0.02,
+  "balance_sheet_change": 0.02,
+  "dissent": 0.02,
+  "rates_alert": ""
+ },
+ {
+  "date": "2026-07-29",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+  "decision": "hold",
+  "stance": 2.59,
+  "stance_conf": 0.66,
+  "shift": "more_hawkish",
+  "shift_conf": 0.34,
+  "inflation_concern": 0.92,
+  "labor_weakening": 0.02,
+  "growth_slowing": 0.02,
+  "balance_sheet_change": 0.02,
+  "dissent": 0.99,
+  "rates_alert": ""
+ },
+ {
+  "date": "2026-06-17",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+  "decision": "hold",
+  "stance": 2.69,
+  "stance_conf": 0.75,
+  "shift": "more_hawkish",
+  "shift_conf": 0.48,
+  "inflation_concern": 0.91,
+  "labor_weakening": 0.04,
+  "growth_slowing": 0.02,
+  "balance_sheet_change": 0.04,
+  "dissent": 0.02,
+  "rates_alert": ""
+ }
+]

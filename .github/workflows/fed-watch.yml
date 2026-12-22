@@ -1,0 +1,58 @@
+name: Fed watch
+
+# 2:05, 2:35 and 4:05 PM New York time, at both UTC offsets. launchd/fedwatch_job.sh decides
+# whether there is anything to do: it only reads the Fed feed while the latest statement day
+# on fomc_dates.txt has not been emailed, so the extra runs exit at once.
+on:
+  schedule:
+    - cron: "5,35 18,19 * * *"
+    - cron: "5 20,21 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: fund-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TZ: America/New_York
+  # PROVING MODE: empty means the Fed email is drafted, never sent. At cutover this becomes "--send".
+  SEND_FLAG: ""
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Is there a statement to read?
+        id: gate
+        run: |
+          why=$(JEV_DIR="$PWD" bash launchd/fedwatch_job.sh --check)
+          echo "$why"
+          case "$why" in *"would check"*) echo "run=yes" >> "$GITHUB_OUTPUT";; esac
+          case "$why" in *"no statement day left"*) echo "stale=yes" >> "$GITHUB_OUTPUT";; esac
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'yes'
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Read the Fed feed
+        if: steps.gate.outputs.run == 'yes'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          pip install -q -r requirements.txt
+          JEV_DIR="$PWD" JEV_PYTHON=python FEDWATCH_SEND="$SEND_FLAG" bash launchd/fedwatch_job.sh
+      - name: Save state
+        if: always() && steps.gate.outputs.run == 'yes'
+        run: ci/push_state.sh "Fed watch $(date '+%F %H:%M %Z')"
+      - name: Fail if fomc_dates.txt has run out
+        if: steps.gate.outputs.stale == 'yes'
+        run: |
+          echo "fomc_dates.txt has no statement day left. Add the new FOMC dates." >&2
+          exit 1

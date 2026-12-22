@@ -1,0 +1,46 @@
+[
+ {
+  "ticker": "RIG",
+  "company": "Transocean Ltd.",
+  "form": "8-K",
+  "filed": "2026-10-23",
+  "accession": "0001104659-26-118513",
+  "items": [
+   "8.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "HY",
+  "positions": [],
+  "url": "https://www.sec.gov/Archives/edgar/data/1451505/000110465926118513/tm2628162d1_8k.htm",
+  "chars": 17283,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "m_and_a",
+  "event_confidence": 1.0,
+  "impact": 1.83,
+  "impact_confidence": 0.48,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.06,
+   "debt_funded_acquisition": 0.06,
+   "new_debt": 0.06,
+   "guidance_cut": 0.04,
+   "weaker_results": 0.18,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.04,
+   "kill_0": 0.05,
+   "kill_1": 0.05
+  },
+  "kill_criteria": [
+   "Transocean cannot refinance or extend debt maturing within 18 months",
+   "Rig contract cancellations or backlog decline large enough to threaten liquidity"
+  ],
+  "input_tokens": 5017,
+  "model": "typesafe/jev-1.14-20261014"
+ }
+]

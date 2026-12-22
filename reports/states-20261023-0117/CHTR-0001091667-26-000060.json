@@ -1,0 +1,19 @@
+{
+ "issuer": {
+  "name": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "ticker": "CHTR"
+ },
+ "holding": {
+  "sleeve": "Media & Technology",
+  "credit_bucket": "HY"
+ },
+ "filing": {
+  "form": "8-K",
+  "filed": "2026-10-19",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "text": "=== chtr-20261019.htm ===\nItem 7.01 of this Current Report on Form 8-K is being furnished to the Securities and Exchange Commission in satisfaction of the public disclosure requirements of Regulation FD and shall not be deemed \"filed\" for any purpose. \n\n ITEM 9.01. FINANCIAL STATEMENTS AND EXHIBITS. \n\n Exhibit Description \n\n 104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL. \n\n SIGNATURES \n\n Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, each of Charter Communications, Inc., CCO Holdings, LLC and CCO Holdings Capital Corp. has duly caused this Current Report to be signed on its behalf by the undersigned hereunto duly authorized. \n\n CHARTER COMMUNICATIONS, INC. \n Registrant \n\n By: /s/ Kevin D. Howard \n Kevin D. Howard \n Date: October 19, 2026 Executive Vice President, Interim Chief Financial Officer, Chief Accounting Officer and Controller \n\n CCO Holdings, LLC \n Registrant \n\n By: /s/ Kevin D. Howard \n Kevin D. Howard \n Date: October 19, 2026 Executive Vice President, Interim Chief Financial Officer, Chief Accounting Officer and Controller \n\n CCO Holdings Capital Corp. \n Registrant \n\n By: /s/ Kevin D. Howard \n Kevin D. Howard \n Date: October 19, 2026 Executive Vice President, Interim Chief Financial Officer, Chief Accounting Officer and Controller"
+ }
+}

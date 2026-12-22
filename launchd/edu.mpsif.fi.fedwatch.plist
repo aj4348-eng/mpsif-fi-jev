@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- MPSIF FI: at 2:05, 2:35 and 4:05 PM and at login, run launchd/fedwatch_job.sh. It checks the
+       Fed feed from each FOMC statement day in fomc_dates.txt until that statement has been emailed,
+       and exits at once otherwise. Only when a new statement is out does it run Jev and email the team.
+       Times are the Mac's local time, taken to be New York. A run missed while the Mac sleeps
+       starts on wake. Settings (OPENROUTER_API_KEY, MONITOR_MAILER_*) come from ~/.zshrc. -->
+  <key>Label</key>
+  <string>edu.mpsif.fi.fedwatch</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/Users/arsh/Desktop/jev/launchd/fedwatch_job.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict>
+      <key>Hour</key>
+      <integer>14</integer>
+      <key>Minute</key>
+      <integer>5</integer>
+    </dict>
+    <dict>
+      <key>Hour</key>
+      <integer>14</integer>
+      <key>Minute</key>
+      <integer>35</integer>
+    </dict>
+    <dict>
+      <key>Hour</key>
+      <integer>16</integer>
+      <key>Minute</key>
+      <integer>5</integer>
+    </dict>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/arsh/Desktop/jev/reports/fedwatch.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/arsh/Desktop/jev/reports/fedwatch.log</string>
+</dict>
+</plist>

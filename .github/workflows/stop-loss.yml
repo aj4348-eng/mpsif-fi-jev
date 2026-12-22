@@ -1,0 +1,61 @@
+name: Stop-loss check
+
+# Daily at 8 AM New York time. Cron is UTC, so it fires at both offsets and the gate keeps the right one.
+on:
+  schedule:
+    - cron: "5 12,13 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: fund-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TZ: America/New_York
+  # PROVING MODE: empty means stop emails are drafted, never sent, and the mailer secrets are not set.
+  # At cutover this becomes "--send". Do not turn it on while the Mac job still runs,
+  # or the whole fund gets every stop email twice.
+  SEND_FLAG: ""
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Only at or after 8 AM New York time
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date +%H)" -ge 8 ]; then
+            echo "run=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'yes'
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'yes'
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Run the loss tracker
+        if: steps.gate.outputs.run == 'yes'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          pip install -q -r requirements.txt
+          set +e
+          python loss_tracker.py --notify $SEND_FLAG > run.out 2>&1
+          echo $? > run.code
+          cat run.out
+          cat run.out >> reports/stoploss.log
+      - name: Save state
+        if: steps.gate.outputs.run == 'yes'
+        run: |
+          code=$(cat run.code); hold=$(grep -c "on hold" run.out || true)
+          rm -f run.out run.code
+          ci/push_state.sh "Stop-loss check $(date '+%F %H:%M %Z')"
+          if [ "$code" != "0" ]; then echo "The loss tracker exited with $code." >&2; exit 1; fi
+          if [ "$hold" != "0" ]; then echo "A Friday stop check is on hold: a holding cannot be measured." >&2; exit 1; fi

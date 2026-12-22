@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-21",
+ "taken_at": "2026-12-21T21:34:44",
+ "positions": [
+  {
+   "symbol": "MBB",
+   "shares": 2002.421,
+   "market_value": 181539.49,
+   "sections": [
+    "MBS"
+   ],
+   "price": 90.66,
+   "duration": 5.66,
+   "avg_cost": 89.76,
+   "description": "Listed under MBS in the holdings sheet"
+  },
+  {
+   "symbol": "IEF",
+   "shares": 675.028,
+   "market_value": 61238.54,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 90.72,
+   "duration": 6.9,
+   "avg_cost": 89.42,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "TLH",
+   "shares": 286.522,
+   "market_value": 27044.81,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 94.39,
+   "duration": 11.55,
+   "avg_cost": 92.22,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "SHY",
+   "shares": 1381.199,
+   "market_value": 111946.18,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 81.05,
+   "duration": 1.8,
+   "avg_cost": 81.28,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "VBIL",
+   "shares": 1086.381,
+   "market_value": 81978.31,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 75.46,
+   "duration": 0.1,
+   "avg_cost": 75.63,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "SPAXX",
+   "shares": 34297.79,
+   "market_value": 34297.79,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 1.0,
+   "duration": 0.0,
+   "avg_cost": 1.0,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "PENDING ACTIVITY",
+   "shares": 65.82,
+   "market_value": 65.82,
+   "sections": [],
+   "price": 1.0,
+   "duration": 0.0,
+   "avg_cost": null,
+   "description": ""
+  },
+  {
+   "symbol": "HYG",
+   "shares": 1005.922,
+   "market_value": 76611.03,
+   "sections": [
+    "Financials",
+    "Technology",
+    "Energy"
+   ],
+   "price": 76.16,
+   "duration": 3.13,
+   "avg_cost": 77.27,
+   "description": "Listed under Financials, Technology, Energy in the holdings sheet"
+  },
+  {
+   "symbol": "LQD",
+   "shares": 227.461,
+   "market_value": 23421.67,
+   "sections": [
+    "Financials",
+    "Technology",
+    "Energy"
+   ],
+   "price": 102.97,
+   "duration": 7.58,
+   "avg_cost": 104.0,
+   "description": "Listed under Financials, Technology, Energy in the holdings sheet"
+  },
+  {
+   "symbol": "125581GX0",
+   "shares": 9.0,
+   "market_value": 9052.92,
+   "sections": [
+    "Financials"
+   ],
+   "price": 1005.88,
+   "duration": 1.188,
+   "avg_cost": 1007.47,
+   "description": "Listed under Financials in the holdings sheet"
+  },
+  {
+   "symbol": "34959EAB5",
+   "shares": 17.0,
+   "market_value": 14843.89,
+   "sections": [
+    "Technology"
+   ],
+   "price": 873.17,
+   "duration": 3.971,
+   "avg_cost": 875.4,
+   "description": "Listed under Technology in the holdings sheet"
+  },
+  {
+   "symbol": "90138FAC6",
+   "shares": 10.0,
+   "market_value": 9499.2,
+   "sections": [
+    "Technology"
+   ],
+   "price": 949.92,
+   "duration": 2.128,
+   "avg_cost": 951.52,
+   "description": "Listed under Technology in the holdings sheet"
+  },
+  {
+   "symbol": "143658AH5",
+   "shares": 15.0,
+   "market_value": 15153.15,
+   "sections": [
+    "C&R"
+   ],
+   "price": 1010.21,
+   "duration": 1.046,
+   "avg_cost": 1012.51,
+   "description": "Listed under C&R in the holdings sheet"
+  },
+  {
+   "symbol": "500255AN4",
+   "shares": 18.0,
+   "market_value": 14506.56,
+   "sections": [
+    "C&R"
+   ],
+   "price": 805.92,
+   "duration": 4.735,
+   "avg_cost": 826.7,
+   "description": "Listed under C&R in the holdings sheet"
+  },
+  {
+   "symbol": "778296AC7",
+   "shares": 30.0,
+   "market_value": 29896.2,
+   "sections": [
+    "C&R"
+   ],
+   "price": 996.54,
+   "duration": 0.205,
+   "avg_cost": 1006.47,
+   "description": "Listed under C&R in the holdings sheet"
+  },
+  {
+   "symbol": "69331CAJ7",
+   "shares": 19.0,
+   "market_value": 18263.37,
+   "sections": [
+    "Energy"
+   ],
+   "price": 961.23,
+   "duration": 3.131,
+   "avg_cost": 967.73,
+   "description": "Listed under Energy in the holdings sheet"
+  },
+  {
+   "symbol": "210385AT7",
+   "shares": 14.0,
+   "market_value": 13498.66,
+   "sections": [
+    "Energy"
+   ],
+   "price": 964.19,
+   "duration": 4.375,
+   "avg_cost": 961.93,
+   "description": "Listed under Energy in the holdings sheet"
+  },
+  {
+   "symbol": "VWOB",
+   "shares": 996.813,
+   "market_value": 62181.19,
+   "sections": [
+    "EM"
+   ],
+   "price": 62.38,
+   "duration": 6.4,
+   "avg_cost": 64.01,
+   "description": "Listed under EM in the holdings sheet"
+  },
+  {
+   "symbol": "JAAA",
+   "shares": 622.309,
+   "market_value": 31370.6,
+   "sections": [
+    "Structured Products"
+   ],
+   "price": 50.41,
+   "duration": 0.12,
+   "avg_cost": 50.55,
+   "description": "Listed under Structured Products in the holdings sheet"
+  },
+  {
+   "symbol": "DABS",
+   "shares": 632.034,
+   "market_value": 31424.73,
+   "sections": [
+    "Structured Products"
+   ],
+   "price": 49.72,
+   "duration": 1.8,
+   "avg_cost": 49.72,
+   "description": "Listed under Structured Products in the holdings sheet"
+  },
+  {
+   "symbol": "031162DP2",
+   "shares": 9.0,
+   "market_value": 8989.74,
+   "sections": [
+    "Healthcare"
+   ],
+   "price": 998.86,
+   "duration": 1.185,
+   "avg_cost": 1001.4,
+   "description": "Listed under Healthcare in the holdings sheet"
+  },
+  {
+   "symbol": "126650CX6",
+   "shares": 10.0,
+   "market_value": 9859.2,
+   "sections": [
+    "Healthcare"
+   ],
+   "price": 985.92,
+   "duration": 1.252,
+   "avg_cost": 988.98,
+   "description": "Listed under Healthcare in the holdings sheet"
+  },
+  {
+   "symbol": "15135BAT8",
+   "shares": 10.0,
+   "market_value": 9570.6,
+   "sections": [
+    "Healthcare"
+   ],
+   "price": 957.06,
+   "duration": 2.721,
+   "avg_cost": 960.56,
+   "description": "Listed under Healthcare in the holdings sheet"
+  },
+  {
+   "symbol": "25525PAB3",
+   "shares": 11.0,
+   "market_value": 9796.71,
+   "sections": [
+    "Healthcare"
+   ],
+   "price": 890.61,
+   "duration": 3.715,
+   "avg_cost": 883.5,
+   "description": "Listed under Healthcare in the holdings sheet"
+  },
+  {
+   "symbol": "404119CY3",
+   "shares": 10.0,
+   "market_value": 9957.2,
+   "sections": [
+    "Healthcare"
+   ],
+   "price": 995.72,
+   "duration": 1.182,
+   "avg_cost": 998.21,
+   "description": "Listed under Healthcare in the holdings sheet"
+  },
+  {
+   "symbol": "88033GDR8",
+   "shares": 10.0,
+   "market_value": 9547.8,
+   "sections": [
+    "Healthcare"
+   ],
+   "price": 954.78,
+   "duration": 2.818,
+   "avg_cost": 959.92,
+   "description": "Listed under Healthcare in the holdings sheet"
+  }
+ ]
+}

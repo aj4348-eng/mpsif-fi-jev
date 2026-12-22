@@ -1,0 +1,44 @@
+[
+ {
+  "date": "2026-09-16",
+  "decision": "hike",
+  "stance": 3.34,
+  "stance_conf": 0.45,
+  "shift": "more_hawkish",
+  "shift_conf": 0.98,
+  "inflation_concern": 0.93,
+  "labor_weakening": 0.02,
+  "growth_slowing": 0.02,
+  "balance_sheet_change": 0.02,
+  "dissent": 0.02,
+  "rates_alert": ""
+ },
+ {
+  "date": "2026-07-29",
+  "decision": "hold",
+  "stance": 2.56,
+  "stance_conf": 0.62,
+  "shift": "more_hawkish",
+  "shift_conf": 0.35,
+  "inflation_concern": 0.91,
+  "labor_weakening": 0.02,
+  "growth_slowing": 0.02,
+  "balance_sheet_change": 0.02,
+  "dissent": 0.99,
+  "rates_alert": ""
+ },
+ {
+  "date": "2026-06-17",
+  "decision": "hold",
+  "stance": 2.67,
+  "stance_conf": 0.73,
+  "shift": "more_hawkish",
+  "shift_conf": 0.52,
+  "inflation_concern": 0.91,
+  "labor_weakening": 0.03,
+  "growth_slowing": 0.02,
+  "balance_sheet_change": 0.04,
+  "dissent": 0.02,
+  "rates_alert": ""
+ }
+]

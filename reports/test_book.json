@@ -1,0 +1,135 @@
+{
+ "_source": "TEST ONLY: real ETF book plus five mock single-name bonds",
+ "_duration_note": "Effective durations are approximate placeholders; update from each fund's factsheet.",
+ "agg_duration": 6.0,
+ "positions": [
+  {
+   "symbol": "LQD",
+   "name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
+   "shares": 1816,
+   "market_value": 188664.24,
+   "sleeve": "us_corporate",
+   "bucket": "IG",
+   "duration": 8.3
+  },
+  {
+   "symbol": "HYG",
+   "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+   "shares": 2450,
+   "market_value": 188674.5,
+   "sleeve": "us_corporate",
+   "bucket": "HY",
+   "duration": 3.0
+  },
+  {
+   "symbol": "MBB",
+   "name": "iShares MBS ETF",
+   "shares": 1967,
+   "market_value": 179705.12,
+   "sleeve": "mbs",
+   "bucket": "GOV",
+   "duration": 5.8
+  },
+  {
+   "symbol": "JAAA",
+   "name": "Janus Henderson AAA CLO ETF",
+   "shares": 1242,
+   "market_value": 62870.04,
+   "sleeve": "structured",
+   "bucket": "IG",
+   "duration": 0.1
+  },
+  {
+   "symbol": "IEF",
+   "name": "iShares 7-10 Year Treasury Bond ETF",
+   "shares": 2767,
+   "market_value": 252046.03,
+   "sleeve": "treasuries",
+   "bucket": "GOV",
+   "duration": 7.1
+  },
+  {
+   "symbol": "TLH",
+   "name": "iShares 10-20 Year Treasury Bond ETF",
+   "shares": 276,
+   "market_value": 26341.44,
+   "sleeve": "treasuries",
+   "bucket": "GOV",
+   "duration": 11.6
+  },
+  {
+   "symbol": "RIG 8.75% 2030",
+   "issuer_ticker": "RIG",
+   "sleeve": "Energy",
+   "bucket": "HY",
+   "market_value": 10000,
+   "duration": 3,
+   "kill_criteria": [
+    "Transocean cannot refinance or extend debt maturing within 18 months",
+    "Rig contract cancellations or backlog decline large enough to threaten liquidity"
+   ]
+  },
+  {
+   "symbol": "CYH 10.875% 2032",
+   "issuer_ticker": "CYH",
+   "sleeve": "Healthcare",
+   "bucket": "HY",
+   "market_value": 10000,
+   "duration": 3,
+   "kill_criteria": [
+    "Community Health Systems reports declining same-store admissions together with weaker cash flow",
+    "Hospital divestiture proceeds are not used to repay debt"
+   ]
+  },
+  {
+   "symbol": "CVS 5.0% 2029",
+   "issuer_ticker": "CVS",
+   "sleeve": "Healthcare",
+   "bucket": "IG",
+   "market_value": 10000,
+   "duration": 3,
+   "kill_criteria": [
+    "CVS abandons deleveraging toward its target leverage or funds a large acquisition with debt"
+   ]
+  },
+  {
+   "symbol": "CHTR 5.375% 2029",
+   "issuer_ticker": "CHTR",
+   "sleeve": "Media & Technology",
+   "bucket": "HY",
+   "market_value": 10000,
+   "duration": 3,
+   "kill_criteria": [
+    "Charter reports accelerating broadband subscriber losses",
+    "Charter raises its leverage target or adds debt for buybacks above its target range"
+   ]
+  },
+  {
+   "symbol": "PBR 5.6% 2030",
+   "issuer_ticker": "PBR",
+   "sleeve": "EM",
+   "bucket": "HY",
+   "market_value": 10000,
+   "duration": 3,
+   "kill_criteria": [
+    "Brazil's government pushes Petrobras into fuel-price controls or non-commercial investment that weakens cash flow",
+    "Petrobras raises capex or dividends enough to push leverage above its debt target"
+   ],
+   "forms": [
+    "6-K"
+   ]
+  }
+ ],
+ "targets": {
+  "treasuries": 0.31,
+  "mbs": 0.2,
+  "structured": 0.07,
+  "us_corporate": 0.35,
+  "em": 0.07
+ },
+ "hy_share_target": 0.5,
+ "hy_share_band": [
+  0.45,
+  0.55
+ ]
+}

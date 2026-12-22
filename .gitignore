@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.tmp
+
+# Emails to nobody: drafts written when a run is not allowed to send.
+reports/outbox/
+
+# These hold the fund members' email addresses, so they stay off GitHub.
+sleeves.json
+apps_script/MonitorMailer.gs
+reports/fedwatch.log

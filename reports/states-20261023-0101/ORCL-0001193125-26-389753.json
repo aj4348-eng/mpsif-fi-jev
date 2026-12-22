@@ -1,0 +1,19 @@
+{
+ "issuer": {
+  "name": "ORACLE CORP",
+  "ticker": "ORCL"
+ },
+ "holding": {
+  "sleeve": "Media & Technology",
+  "credit_bucket": "IG"
+ },
+ "filing": {
+  "form": "8-K",
+  "filed": "2026-09-14",
+  "items": [
+   "8.01",
+   "9.01"
+  ],
+  "text": "=== d20034d8k.htm ===\nItem\u20098.01 Other Events \n On September 12, 2026, Oracle issued a press release announcing that Larry Ellison, Executive Chair of the Board and Chief Technology Officer of Oracle Corporation (\u201cOracle\u201d), has cancelled his 10b5-1 Plan to sell Oracle stock. No Oracle stock was sold under the plan prior to termination. A copy of the press release is attached as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated herein by reference. \n Section 9\u2014Financial Statements and Exhibits \n Item\u20099.01 Financial Statements and Exhibits \n (d) Exhibits \n\n Exhibit\nNo. \n\n Description \n\n 99.1 \n\n Press Release \u2013 Larry Ellison Cancels His Plan to Sell Oracle Stock, dated September 12, 2026 \n\n 104 \n\n Cover Page Interactive Data File (embedded within the Inline XBRL document) \n\n SIGNATURE \n Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. \n\n ORACLE CORPORATION \n\n Dated: September 14, 2026 \n\n By: \n\n /s/ Kimberly Woolley\n\n Name: \n\n Kimberly Woolley \n\n Title: \n\n Senior Vice President, Assistant General Counsel and Assistant Secretary\n\n=== d20034dex991.htm ===\nEX-99.1\n 2\n d20034dex991.htm\n EX-99.1\n\n EX-99.1 \n\n Exhibit 99.1 \n\n Contact:\u2003\u2002 \n\n Ken Bond \n\n Deborah Hellinger \n\n Oracle Investor Relations \n\n Oracle Corporate Communications \n\n 1.650.607.0349 \n\n 1.212.508.7935 \n\n ken.bond@oracle.com \n\n deborah.hellinger@oracle.com \n\n Larry Ellison Cancels His Plan to Sell Oracle Stock \n\n AUSTIN, Texas, September 12, 2026 \u2014 Oracle Corporation (NYSE: ORCL) today announced that Larry Ellison, Executive Chair of the Board and Chief\nTechnology Officer, has cancelled his 10b5-1 Plan to sell Oracle stock. No Oracle stock was sold under that plan, and he has no other plans to sell any of his Oracle stock. \n\n About Oracle \n Oracle offers integrated suites of\napplications plus secure, autonomous infrastructure in the Oracle Cloud. For more information about Oracle (NYSE: ORCL), please visit us at www.oracle.com . \n\n # # # \n Trademarks \n\n Oracle, Java, MySQL, and NetSuite are registered trademarks of Oracle Corporation. NetSuite was the first cloud company\u2014ushering in the new era of cloud\ncomputing. \n \u201cSafe Harbor\u201d Statement: Statements in this press release relating to future plans, expectations, beliefs,\nintentions and prospects, are \u201cforward-looking statements\u201d and are subject to material risks and uncertainties. A detailed discussion of risks that affect our business is contained in our SEC filings, including our most recent reports on\nForm 10-K and Form 10-Q, particularly under the heading \u201cRisk Factors.\u201d Copies of these filings are available online from the SEC or by contacting\nOracle\u2019s Investor Relations Department at (650) 506-4073 or by clicking on SEC Filings on the Oracle Investor Relations website at www.oracle.com/investor/. All information set forth in this press\nrelease is current as of September 12, 2026. Oracle undertakes no duty to update any statement in light of new information or future events."
+ }
+}

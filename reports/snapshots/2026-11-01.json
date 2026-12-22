@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-01",
+ "taken_at": "2026-11-01T22:46:33",
+ "positions": [
+  {
+   "symbol": "LQD",
+   "shares": 1840.634,
+   "market_value": 191922.91,
+   "price": 104.27,
+   "avg_cost": 102.54
+  },
+  {
+   "symbol": "HYG",
+   "shares": 2442.378,
+   "market_value": 189113.33,
+   "price": 77.43,
+   "avg_cost": 77.28
+  },
+  {
+   "symbol": "MBB",
+   "shares": 2002.421,
+   "market_value": 184302.83,
+   "price": 92.04,
+   "avg_cost": 89.76
+  },
+  {
+   "symbol": "JAAA",
+   "shares": 1244.664,
+   "market_value": 62780.85,
+   "price": 50.44,
+   "avg_cost": 50.55
+  },
+  {
+   "symbol": "IEF",
+   "shares": 2820.268,
+   "market_value": 258787.79,
+   "price": 91.76,
+   "avg_cost": 89.42
+  },
+  {
+   "symbol": "TLH",
+   "shares": 286.522,
+   "market_value": 27523.3,
+   "price": 96.06,
+   "avg_cost": 92.22
+  }
+ ]
+}

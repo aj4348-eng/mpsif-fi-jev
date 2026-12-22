@@ -1,0 +1,700 @@
+{
+  "_source": "Positions sync from the MPSIF FI holdings Google Sheet (1ceKxjvUTZ4CEzPDdwcROR7w-OCEuZvRrR9eBK4uiqg0) via sync_book.py. Edit `securities`, not `positions`.",
+  "_securities_note": "Per-symbol data the sheet doesn't have: sleeve, bucket (IG, HY, GOV, CASH, or MIXED with hy_share), and for single-name bonds issuer_ticker and kill_criteria (plus \"forms\": [\"6-K\"] for EM issuers). Durations are copied from the sheet's Dur (yrs) column on every sync. Cash-like rows are classified automatically.",
+  "agg_duration": 6.0,
+  "targets": {
+    "treasuries": 0.31,
+    "mbs": 0.2,
+    "structured": 0.07,
+    "us_corporate": 0.35,
+    "em": 0.07
+  },
+  "hy_share_target": 0.5,
+  "hy_share_band": [
+    0.45,
+    0.55
+  ],
+  "hy_share_hard": [
+    0.4,
+    0.6
+  ],
+  "securities": {
+    "LQD": {
+      "name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "duration": 7.58,
+      "duration_as_of": "12/15/2026",
+      "duration_source": "https://www.blackrock.com/us/individual/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf-lqd"
+    },
+    "HYG": {
+      "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+      "sleeve": "us_corporate",
+      "bucket": "HY",
+      "duration": 3.13,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf-hyg"
+    },
+    "MBB": {
+      "name": "iShares MBS ETF",
+      "sleeve": "mbs",
+      "bucket": "GOV",
+      "duration": 5.66,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239465/ishares-mbs-etf"
+    },
+    "JAAA": {
+      "name": "Janus Henderson AAA CLO ETF",
+      "sleeve": "structured",
+      "bucket": "IG",
+      "duration": 0.12,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.janushenderson.com/en-us/advisor/product/jaaa-aaa-clo-etf/"
+    },
+    "IEF": {
+      "name": "iShares 7-10 Year Treasury Bond ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 6.9,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239456/ishares-short-maturity-bond-etf"
+    },
+    "TLH": {
+      "name": "iShares 10-20 Year Treasury Bond ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 11.55,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239453/ishares-10-20-year-treasury-bond-etf"
+    },
+    "SHY": {
+      "name": "iShares 1-3 Year Treasury Bond ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 1.8,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239452/"
+    },
+    "VWOB": {
+      "name": "Vanguard Emerging Markets Government Bond ETF",
+      "sleeve": "em",
+      "bucket": "MIXED",
+      "hy_share": 0.413,
+      "duration": 6.4,
+      "duration_as_of": "10/31/2026",
+      "duration_source": "https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3820.pdf",
+      "hy_share_source": "Vanguard VWOB fact sheet (F3820), distribution by credit quality as of 9/30/2026: BB 24.5% + B 13.8% + CCC or lower 3.0%; IG AA 9.5% + A 20.9% + BBB 28.2%"
+    },
+    "SPAXX": {
+      "name": "Fidelity Government Money Market Fund (cash sweep)",
+      "sleeve": "cash",
+      "bucket": "CASH",
+      "duration": 0.0,
+      "duration_as_of": "11/13/2026",
+      "duration_source": "Cash proxy: assumed zero duration"
+    },
+    "VBIL": {
+      "name": "Vanguard 0-3 Month Treasury Bill ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 0.1,
+      "duration_as_of": "10/31/2026",
+      "duration_source": "https://fund-docs.vanguard.com/FV042.pdf"
+    },
+    "PENDING ACTIVITY": {
+      "name": "Cash (classified automatically)",
+      "sleeve": "cash",
+      "bucket": "CASH",
+      "duration": 0.0,
+      "duration_as_of": "11/13/2026",
+      "duration_source": "Cash payable: assumed zero duration"
+    },
+    "34959EAB5": {
+      "name": "Listed under Technology in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.39,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 3.971,
+      "duration_as_of": "11/30/2026"
+    },
+    "143658AH5": {
+      "name": "Listed under C&R in the holdings sheet",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.3,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.046,
+      "duration_as_of": "11/30/2026"
+    },
+    "500255AN4": {
+      "name": "Listed under C&R in the holdings sheet",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.34,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 4.735,
+      "duration_as_of": "11/30/2026"
+    },
+    "778296AC7": {
+      "name": "Listed under C&R in the holdings sheet",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.35,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 0.205,
+      "duration_as_of": "11/30/2026"
+    },
+    "DABS": {
+      "name": "DoubleLine Asset-Backed Securities ETF",
+      "sleeve": "structured",
+      "bucket": "MIXED",
+      "auto": true,
+      "auto_confidence": 0.44,
+      "auto_classified_at": "2026-11-30",
+      "hy_share": 0.54,
+      "hy_share_estimated": true,
+      "auto_low_confidence": true,
+      "duration": 1.8,
+      "duration_as_of": "11/30/2026"
+    },
+    "031162DP2": {
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.36,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.185,
+      "duration_as_of": "11/30/2026"
+    },
+    "126650CX6": {
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.35,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.252,
+      "duration_as_of": "11/30/2026"
+    },
+    "15135BAT8": {
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.31,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 2.721,
+      "duration_as_of": "11/30/2026"
+    },
+    "25525PAB3": {
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.21,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 3.715,
+      "duration_as_of": "11/30/2026"
+    },
+    "404119CY3": {
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.35,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.182,
+      "duration_as_of": "11/30/2026"
+    },
+    "88033GDR8": {
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.37,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 2.818,
+      "duration_as_of": "11/30/2026"
+    },
+    "125581GX0": {
+      "name": "Listed under Financials in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.25,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 1.188,
+      "duration_as_of": "12/11/2026"
+    },
+    "90138FAC6": {
+      "name": "Listed under Technology in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.45,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 2.128,
+      "duration_as_of": "12/11/2026"
+    },
+    "69331CAJ7": {
+      "name": "Listed under Energy in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.26,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 3.131,
+      "duration_as_of": "12/11/2026"
+    },
+    "210385AT7": {
+      "name": "Listed under Energy in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.24,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 4.375,
+      "duration_as_of": "12/11/2026"
+    }
+  },
+  "positions": [
+    {
+      "symbol": "MBB",
+      "name": "iShares MBS ETF",
+      "sleeve": "mbs",
+      "bucket": "GOV",
+      "duration": 5.66,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239465/ishares-mbs-etf",
+      "shares": 2002.421,
+      "market_value": 181539.49,
+      "price": 90.66
+    },
+    {
+      "symbol": "IEF",
+      "name": "iShares 7-10 Year Treasury Bond ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 6.9,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239456/ishares-short-maturity-bond-etf",
+      "shares": 675.028,
+      "market_value": 61238.54,
+      "price": 90.72
+    },
+    {
+      "symbol": "TLH",
+      "name": "iShares 10-20 Year Treasury Bond ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 11.55,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239453/ishares-10-20-year-treasury-bond-etf",
+      "shares": 286.522,
+      "market_value": 27044.81,
+      "price": 94.39
+    },
+    {
+      "symbol": "SHY",
+      "name": "iShares 1-3 Year Treasury Bond ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 1.8,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239452/",
+      "shares": 1381.199,
+      "market_value": 111946.18,
+      "price": 81.05
+    },
+    {
+      "symbol": "VBIL",
+      "name": "Vanguard 0-3 Month Treasury Bill ETF",
+      "sleeve": "treasuries",
+      "bucket": "GOV",
+      "duration": 0.1,
+      "duration_as_of": "10/31/2026",
+      "duration_source": "https://fund-docs.vanguard.com/FV042.pdf",
+      "shares": 1086.381,
+      "market_value": 81978.31,
+      "price": 75.46
+    },
+    {
+      "symbol": "SPAXX",
+      "name": "Fidelity Government Money Market Fund (cash sweep)",
+      "sleeve": "cash",
+      "bucket": "CASH",
+      "duration": 0.0,
+      "duration_as_of": "11/13/2026",
+      "duration_source": "Cash proxy: assumed zero duration",
+      "shares": 34297.79,
+      "market_value": 34297.79,
+      "price": 1.0
+    },
+    {
+      "symbol": "HYG",
+      "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+      "sleeve": "us_corporate",
+      "bucket": "HY",
+      "duration": 3.13,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf-hyg",
+      "shares": 1005.922,
+      "market_value": 76611.03,
+      "price": 76.16
+    },
+    {
+      "symbol": "LQD",
+      "name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "duration": 7.58,
+      "duration_as_of": "12/15/2026",
+      "duration_source": "https://www.blackrock.com/us/individual/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf-lqd",
+      "shares": 227.461,
+      "market_value": 23421.67,
+      "price": 102.97
+    },
+    {
+      "symbol": "125581GX0",
+      "name": "Listed under Financials in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.25,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 1.188,
+      "duration_as_of": "12/11/2026",
+      "shares": 9.0,
+      "market_value": 9052.92,
+      "price": 1005.88
+    },
+    {
+      "symbol": "34959EAB5",
+      "name": "Listed under Technology in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.39,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 3.971,
+      "duration_as_of": "11/30/2026",
+      "shares": 17.0,
+      "market_value": 14843.89,
+      "price": 873.17
+    },
+    {
+      "symbol": "90138FAC6",
+      "name": "Listed under Technology in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.45,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 2.128,
+      "duration_as_of": "12/11/2026",
+      "shares": 10.0,
+      "market_value": 9499.2,
+      "price": 949.92
+    },
+    {
+      "symbol": "143658AH5",
+      "name": "Listed under C&R in the holdings sheet",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.3,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.046,
+      "duration_as_of": "11/30/2026",
+      "shares": 15.0,
+      "market_value": 15153.15,
+      "price": 1010.21
+    },
+    {
+      "symbol": "500255AN4",
+      "name": "Listed under C&R in the holdings sheet",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.34,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 4.735,
+      "duration_as_of": "11/30/2026",
+      "shares": 18.0,
+      "market_value": 14506.56,
+      "price": 805.92
+    },
+    {
+      "symbol": "778296AC7",
+      "name": "Listed under C&R in the holdings sheet",
+      "sleeve": "us_corporate",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.35,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 0.205,
+      "duration_as_of": "11/30/2026",
+      "shares": 30.0,
+      "market_value": 29896.2,
+      "price": 996.54
+    },
+    {
+      "symbol": "69331CAJ7",
+      "name": "Listed under Energy in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.26,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 3.131,
+      "duration_as_of": "12/11/2026",
+      "shares": 19.0,
+      "market_value": 18263.37,
+      "price": 961.23
+    },
+    {
+      "symbol": "210385AT7",
+      "name": "Listed under Energy in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.24,
+      "auto_classified_at": "2026-12-11",
+      "auto_low_confidence": true,
+      "duration": 4.375,
+      "duration_as_of": "12/11/2026",
+      "shares": 14.0,
+      "market_value": 13498.66,
+      "price": 964.19
+    },
+    {
+      "symbol": "VWOB",
+      "name": "Vanguard Emerging Markets Government Bond ETF",
+      "sleeve": "em",
+      "bucket": "MIXED",
+      "hy_share": 0.413,
+      "duration": 6.4,
+      "duration_as_of": "10/31/2026",
+      "duration_source": "https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3820.pdf",
+      "hy_share_source": "Vanguard VWOB fact sheet (F3820), distribution by credit quality as of 9/30/2026: BB 24.5% + B 13.8% + CCC or lower 3.0%; IG AA 9.5% + A 20.9% + BBB 28.2%",
+      "shares": 996.813,
+      "market_value": 62181.19,
+      "price": 62.38
+    },
+    {
+      "symbol": "JAAA",
+      "name": "Janus Henderson AAA CLO ETF",
+      "sleeve": "structured",
+      "bucket": "IG",
+      "duration": 0.12,
+      "duration_as_of": "12/21/2026",
+      "duration_source": "https://www.janushenderson.com/en-us/advisor/product/jaaa-aaa-clo-etf/",
+      "shares": 622.309,
+      "market_value": 31507.5,
+      "price": 50.63
+    },
+    {
+      "symbol": "DABS",
+      "name": "DoubleLine Asset-Backed Securities ETF",
+      "sleeve": "structured",
+      "bucket": "MIXED",
+      "auto": true,
+      "auto_confidence": 0.44,
+      "auto_classified_at": "2026-11-30",
+      "hy_share": 0.54,
+      "hy_share_estimated": true,
+      "auto_low_confidence": true,
+      "duration": 1.8,
+      "duration_as_of": "11/30/2026",
+      "shares": 632.034,
+      "market_value": 31424.73,
+      "price": 49.72
+    },
+    {
+      "symbol": "031162DP2",
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.36,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.185,
+      "duration_as_of": "11/30/2026",
+      "shares": 9.0,
+      "market_value": 8989.74,
+      "price": 998.86
+    },
+    {
+      "symbol": "126650CX6",
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.35,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.252,
+      "duration_as_of": "11/30/2026",
+      "shares": 10.0,
+      "market_value": 9859.2,
+      "price": 985.92
+    },
+    {
+      "symbol": "15135BAT8",
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.31,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 2.721,
+      "duration_as_of": "11/30/2026",
+      "shares": 10.0,
+      "market_value": 9570.6,
+      "price": 957.06
+    },
+    {
+      "symbol": "25525PAB3",
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.21,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 3.715,
+      "duration_as_of": "11/30/2026",
+      "shares": 11.0,
+      "market_value": 9796.71,
+      "price": 890.61
+    },
+    {
+      "symbol": "404119CY3",
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.35,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 1.182,
+      "duration_as_of": "11/30/2026",
+      "shares": 10.0,
+      "market_value": 9957.2,
+      "price": 995.72
+    },
+    {
+      "symbol": "88033GDR8",
+      "name": "Listed under Healthcare in the holdings sheet",
+      "sleeve": "other",
+      "bucket": "IG",
+      "auto": true,
+      "auto_confidence": 0.37,
+      "auto_classified_at": "2026-11-30",
+      "auto_low_confidence": true,
+      "duration": 2.818,
+      "duration_as_of": "11/30/2026",
+      "shares": 10.0,
+      "market_value": 9547.8,
+      "price": 954.78
+    }
+  ],
+  "unmapped": [],
+  "synced_at": "2026-12-21T18:29:30",
+  "stoploss": {
+    "_note": "Stop-loss v3 loss thresholds (relative to the Agg, % of the fund). hwm_start = adoption date; losses are measured from the high-water mark since then.",
+    "hwm_start": "2026-10-23",
+    "rates": {
+      "R1 review": 1.0,
+      "R2 de-risk": 1.8,
+      "R3 neutral": 2.5
+    },
+    "credit": {
+      "C1 review": 2.5,
+      "C2 de-risk": 3.5,
+      "C3 reset": 4.5
+    },
+    "fund": {
+      "joint review": 4.0,
+      "full reset": 6.0
+    },
+    "early_warning": 0.75,
+    "sector": {
+      "Media & Technology": [
+        4.0,
+        6.0
+      ],
+      "Energy": [
+        9.0,
+        13.5
+      ],
+      "Consumer / Retail": [
+        2.5,
+        4.0
+      ],
+      "Financials": [
+        5.0,
+        7.5
+      ],
+      "Healthcare": [
+        4.0,
+        6.0
+      ],
+      "EM": [
+        4.0,
+        6.0
+      ],
+      "Structured Products": [
+        3.0,
+        4.5
+      ]
+    },
+    "position": {
+      "IG": [
+        3.0,
+        6.0
+      ],
+      "HY": [
+        7.0,
+        15.0
+      ]
+    },
+    "agg_proxy": "AGG",
+    "agg_credit_weight": 0.25,
+    "agg_credit_spread_duration": 6.8,
+    "peers": {
+      "IG": "LQD",
+      "HY": "HYG"
+    }
+  },
+  "holdings_as_of": "Dec 10, 2026 4:51 PM ET"
+}

@@ -1,0 +1,291 @@
+[
+ {
+  "ticker": "OXY",
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "form": "8-K",
+  "filed": "2026-10-13",
+  "accession": "0001628280-26-065586",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "IG",
+  "chars": 11484
+ },
+ {
+  "ticker": "OXY",
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "form": "8-K",
+  "filed": "2026-08-05",
+  "accession": "0001628280-26-053377",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "IG",
+  "chars": 52060
+ },
+ {
+  "ticker": "RIG",
+  "company": "Transocean Ltd.",
+  "form": "8-K",
+  "filed": "2026-10-19",
+  "accession": "0001451505-26-000077",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "HY",
+  "chars": 7065
+ },
+ {
+  "ticker": "RIG",
+  "company": "Transocean Ltd.",
+  "form": "8-K",
+  "filed": "2026-10-15",
+  "accession": "0001451505-26-000075",
+  "items": [
+   "1.01",
+   "2.03",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "HY",
+  "chars": 10157
+ },
+ {
+  "ticker": "CVS",
+  "company": "CVS HEALTH Corp",
+  "form": "8-K",
+  "filed": "2026-08-17",
+  "accession": "0001193125-26-354096",
+  "items": [
+   "5.02",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "IG",
+  "chars": 8411
+ },
+ {
+  "ticker": "CVS",
+  "company": "CVS HEALTH Corp",
+  "form": "8-K",
+  "filed": "2026-08-05",
+  "accession": "0000064803-26-000097",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "IG",
+  "chars": 46757
+ },
+ {
+  "ticker": "CYH",
+  "company": "COMMUNITY HEALTH SYSTEMS INC",
+  "form": "8-K",
+  "filed": "2026-07-22",
+  "accession": "0001193125-26-312454",
+  "items": [
+   "2.02",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "HY",
+  "chars": 56193
+ },
+ {
+  "ticker": "CYH",
+  "company": "COMMUNITY HEALTH SYSTEMS INC",
+  "form": "8-K",
+  "filed": "2026-06-01",
+  "accession": "0001193125-26-251540",
+  "items": [
+   "2.01",
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "HY",
+  "chars": 19822
+ },
+ {
+  "ticker": "TGT",
+  "company": "TARGET CORP",
+  "form": "8-K",
+  "filed": "2026-08-19",
+  "accession": "0000027419-26-000034",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "IG",
+  "chars": 27827
+ },
+ {
+  "ticker": "TGT",
+  "company": "TARGET CORP",
+  "form": "8-K",
+  "filed": "2026-08-14",
+  "accession": "0000027419-26-000032",
+  "items": [
+   "1.01",
+   "1.02",
+   "2.03",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "IG",
+  "chars": 4114
+ },
+ {
+  "ticker": "M",
+  "company": "Macy's, Inc.",
+  "form": "8-K",
+  "filed": "2026-09-10",
+  "accession": "0001628280-26-061217",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "HY",
+  "chars": 28291
+ },
+ {
+  "ticker": "M",
+  "company": "Macy's, Inc.",
+  "form": "8-K",
+  "filed": "2026-06-03",
+  "accession": "0001628280-26-040037",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "HY",
+  "chars": 23637
+ },
+ {
+  "ticker": "JPM",
+  "company": "JPMORGAN CHASE & CO",
+  "form": "8-K",
+  "filed": "2026-10-20",
+  "accession": "0001193125-26-426704",
+  "items": [
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "IG",
+  "chars": 1696
+ },
+ {
+  "ticker": "JPM",
+  "company": "JPMORGAN CHASE & CO",
+  "form": "8-K",
+  "filed": "2026-10-13",
+  "accession": "0001628280-26-065616",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "IG",
+  "chars": 2680
+ },
+ {
+  "ticker": "OMF",
+  "company": "OneMain Holdings, Inc.",
+  "form": "8-K",
+  "filed": "2026-08-20",
+  "accession": "0001140361-26-033889",
+  "items": [
+   "1.01",
+   "2.03",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "HY",
+  "chars": 5965
+ },
+ {
+  "ticker": "OMF",
+  "company": "OneMain Holdings, Inc.",
+  "form": "8-K",
+  "filed": "2026-08-07",
+  "accession": "0001140361-26-031876",
+  "items": [
+   "1.01",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "HY",
+  "chars": 3105
+ },
+ {
+  "ticker": "ORCL",
+  "company": "ORACLE CORP",
+  "form": "8-K",
+  "filed": "2026-09-14",
+  "accession": "0001193125-26-389753",
+  "items": [
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "IG",
+  "chars": 3100
+ },
+ {
+  "ticker": "ORCL",
+  "company": "ORACLE CORP",
+  "form": "8-K",
+  "filed": "2026-09-10",
+  "accession": "0001193125-26-387905",
+  "items": [
+   "2.02",
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "IG",
+  "chars": 34434
+ },
+ {
+  "ticker": "CHTR",
+  "company": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "form": "8-K",
+  "filed": "2026-10-19",
+  "accession": "0001091667-26-000060",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "HY",
+  "chars": 1331
+ },
+ {
+  "ticker": "CHTR",
+  "company": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "form": "8-K",
+  "filed": "2026-10-13",
+  "accession": "0001140361-26-039336",
+  "items": [
+   "5.02",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "HY",
+  "chars": 4871
+ }
+]

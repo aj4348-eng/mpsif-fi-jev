@@ -1,0 +1,134 @@
+{
+ "date": "2026-11-25",
+ "taken_at": "2026-11-25T11:10:38",
+ "positions": [
+  {
+   "symbol": "MBB",
+   "shares": 2002.421,
+   "market_value": 184783.41,
+   "sections": [
+    "MBS"
+   ],
+   "price": 92.28,
+   "duration": 5.72,
+   "avg_cost": 89.76,
+   "description": "Listed under MBS in the holdings sheet"
+  },
+  {
+   "symbol": "IEF",
+   "shares": 675.028,
+   "market_value": 62413.09,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 92.46,
+   "duration": 6.78,
+   "avg_cost": 89.42,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "TLH",
+   "shares": 286.522,
+   "market_value": 27769.71,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 96.92,
+   "duration": 11.48,
+   "avg_cost": 92.22,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "SHY",
+   "shares": 1381.199,
+   "market_value": 112871.58,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 81.72,
+   "duration": 1.78,
+   "avg_cost": 81.28,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "VBIL",
+   "shares": 1086.381,
+   "market_value": 82260.77,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 75.72,
+   "duration": 0.1,
+   "avg_cost": 75.63,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "SPAXX",
+   "shares": 13274.38,
+   "market_value": 13274.38,
+   "sections": [
+    "US Treasuries"
+   ],
+   "price": 1.0,
+   "duration": 0.0,
+   "avg_cost": 1.0,
+   "description": "Listed under US Treasuries in the holdings sheet"
+  },
+  {
+   "symbol": "HYG",
+   "shares": 2030.924,
+   "market_value": 154878.25,
+   "sections": [
+    "Financials",
+    "Technology",
+    "C&R",
+    "Energy",
+    "Healthcare"
+   ],
+   "price": 76.26,
+   "duration": 3.18,
+   "avg_cost": 77.27,
+   "description": "Listed under Financials, Technology, C&R, Energy, Healthcare in the holdings sheet"
+  },
+  {
+   "symbol": "LQD",
+   "shares": 1442.149,
+   "market_value": 150618.05,
+   "sections": [
+    "Financials",
+    "Technology",
+    "C&R",
+    "Energy",
+    "Healthcare"
+   ],
+   "price": 104.44,
+   "duration": 7.58,
+   "avg_cost": 102.94,
+   "description": "Listed under Financials, Technology, C&R, Energy, Healthcare in the holdings sheet"
+  },
+  {
+   "symbol": "VWOB",
+   "shares": 996.813,
+   "market_value": 62679.6,
+   "sections": [
+    "EM"
+   ],
+   "price": 62.88,
+   "duration": 6.4,
+   "avg_cost": 64.01,
+   "description": "Listed under EM in the holdings sheet"
+  },
+  {
+   "symbol": "JAAA",
+   "shares": 1244.664,
+   "market_value": 63042.23,
+   "sections": [
+    "Structured Products"
+   ],
+   "price": 50.65,
+   "duration": 0.18,
+   "avg_cost": 50.55,
+   "description": "Listed under Structured Products in the holdings sheet"
+  }
+ ]
+}

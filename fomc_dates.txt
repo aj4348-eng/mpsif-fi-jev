@@ -1,0 +1,22 @@
+# FOMC statement days: the second day of each scheduled meeting, when the statement comes out
+# at 2:00 PM New York time. launchd/fedwatch_job.sh starts checking the Fed feed on each of these
+# days and keeps checking until that statement has been emailed (reports/fed_seen.json), so a
+# closed laptop delays the email but cannot lose it. One date per line, YYYY-MM-DD; anything
+# after the date is a note.
+#
+# Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm, read 2026-11-25.
+# The Fed calls every 2027 and 2028 date tentative until the meeting before it confirms it,
+# so check this list against that page when a new year's calendar comes out.
+# An unscheduled statement between meetings is not on this list. To check by hand:
+#   .venv/bin/python fedwatch.py --if-new --notify --send
+
+2026-12-09  meeting Dec 8-9, with projections
+2027-01-27  meeting Jan 26-27
+2027-03-17  meeting Mar 16-17
+2027-04-28  meeting Apr 27-28
+2027-06-09  meeting Jun 8-9
+2027-07-28  meeting Jul 27-28
+2027-09-15  meeting Sep 14-15
+2027-10-27  meeting Oct 26-27, listed with "Monetary Policy Strategy Meeting"
+2027-11-17  meeting Nov 16-17
+2028-01-26  meeting Jan 25-26

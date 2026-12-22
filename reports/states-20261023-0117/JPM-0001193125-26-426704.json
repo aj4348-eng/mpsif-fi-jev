@@ -1,0 +1,19 @@
+{
+ "issuer": {
+  "name": "JPMORGAN CHASE & CO",
+  "ticker": "JPM"
+ },
+ "holding": {
+  "sleeve": "Financials",
+  "credit_bucket": "IG"
+ },
+ "filing": {
+  "form": "8-K",
+  "filed": "2026-10-20",
+  "items": [
+   "8.01",
+   "9.01"
+  ],
+  "text": "=== d351999d8k.htm ===\nItem\u20098.01. \n Other Events. \n\n On October 20, 2026, JPMorgan Chase & Co. closed public offerings of (i) $350,000,000 aggregate principal amount of Floating Rate Notes due 2030 (the \u201cFloating Rate Notes\u201d), (ii) $2,900,000,000 aggregate principal amount of Fixed-to-Floating Rate Notes due 2030 (the \u201c2030 Fixed-to-Floating Rate Notes\u201d) and (iii) $3,750,000,000 aggregate principal amount of Fixed-to-Floating Rate Notes due 2037 (together with the Floating Rate Notes and the 2030 Fixed-to-Floating Rate Notes, the \u201cNotes\u201d). \n The offerings of the Notes were registered under the Securities Act of 1933, as amended, pursuant to a registration statement on Form S-3 (File No. 333-285537), as amended. In connection with these offerings, the legal opinion as to the legality of the Notes is being filed as Exhibit 5.1 to this report. \n\n Item\u20099.01. \n Financial Statements and Exhibits. \n\n (d) Exhibits \n\n 5.1 \n\n Opinion of Simpson Thacher & Bartlett LLP as to the legality of the Notes. \n\n 23.1 \n\n Consent of Simpson Thacher & Bartlett LLP (included as part of Exhibit 5.1). \n\n 101 \n\n Pursuant to Rule 406 of Regulation S-T, the cover page is formatted in Inline XBRL (Inline eXtensible Business Reporting Language). \n\n 104 \n\n Cover Page Interactive Data File (embedded within the Inline XBRL document and included in Exhibit 101). \n\n SIGNATURE \n Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. \n\n JPMORGAN CHASE & CO.\n\n (Registrant)\n\n By:\n\n /s/ Jordan A. Costa\n\n Name:\n\n Jordan A. Costa\n\n Title:\n\n Managing Director\n\n Dated: October 20, 2026"
+ }
+}

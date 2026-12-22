@@ -1,0 +1,592 @@
+Stop-loss v3 (since 2026-10-23): Not enough trading days since the high-water-mark start yet.
+Notify: Not enough trading days since the high-water-mark start yet.
+Stop-loss v3 (since 2026-10-23): Not enough trading days since the high-water-mark start yet.
+Notify: Not enough trading days since the high-water-mark start yet.
+Stop-loss v3 (since 2026-10-23): Not enough trading days since the high-water-mark start yet.
+Notify: Not enough trading days since the high-water-mark start yet.
+Stop-loss v3 status, 2026-10-23 to 2026-10-26 (2 trading days; high-water mark 2026-10-26)
+  Fund +0.16% vs Agg (AGG) +0.09%
+  Loss from high-water mark: total 0.00% = rates -0.00% + credit +0.00%
+  Shadow (spread move since the mark): +0.00%  [IG +0bp, HY +0bp, EM +0bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-10-26 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-10-27 (3 trading days; high-water mark 2026-10-27)
+  Fund +0.33% vs Agg (AGG) +0.14%
+  Loss from high-water mark: total 0.00% = rates -0.00% + credit +0.00%
+  Shadow (spread move since the mark): +0.00%  [IG +0bp, HY +0bp, EM +0bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-10-27 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-10-28 (4 trading days; high-water mark 2026-10-28)
+  Fund +0.15% vs Agg (AGG) -0.07%
+  Loss from high-water mark: total 0.00% = rates -0.00% + credit +0.00%
+  Shadow (spread move since the mark): +0.00%  [IG +0bp, HY +0bp, EM +0bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-10-28 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-10-29 (5 trading days; high-water mark 2026-10-28)
+  Fund +0.38% vs Agg (AGG) +0.20%
+  Loss from high-water mark: total 0.04% = rates -0.00% + credit +0.04%
+  Shadow (spread move since the mark): +0.00%  [IG +0bp, HY +0bp, EM +0bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-10-29 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-10-30 (6 trading days; high-water mark 2026-10-28)
+  Fund +0.60% vs Agg (AGG) +0.42%
+  Loss from high-water mark: total 0.04% = rates +0.01% + credit +0.02%
+  Shadow (spread move since the mark): +0.08%  [IG +3bp, HY +12bp, EM +3bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: no new stop-loss levels passed at the close of 2026-10-30.
+Stop-loss v3 status, 2026-10-23 to 2026-10-30 (6 trading days; high-water mark 2026-10-28)
+  Fund +0.60% vs Agg (AGG) +0.42%
+  Loss from high-water mark: total 0.04% = rates +0.01% + credit +0.02%
+  Shadow (spread move since the mark): +0.08%  [IG +3bp, HY +12bp, EM +3bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-10-30 already evaluated.
+Stop-loss v3 status, 2026-10-23 to 2026-10-30 (6 trading days; high-water mark 2026-10-28)
+  Fund +0.60% vs Agg (AGG) +0.42%
+  Loss from high-water mark: total 0.04% = rates +0.01% + credit +0.02%
+  Shadow (spread move since the mark): +0.08%  [IG +3bp, HY +12bp, EM +3bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-10-30 already evaluated.
+Stop-loss v3 status, 2026-10-23 to 2026-11-02 (7 trading days; high-water mark 2026-10-28)
+  Fund +0.19% vs Agg (AGG) +0.21%
+  Loss from high-water mark: total 0.24% = rates +0.07% + credit +0.17%
+  Shadow (spread move since the mark): +0.19%  [IG +8bp, HY +30bp, EM +11bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-11-02 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-11-03 (8 trading days; high-water mark 2026-10-28)
+  Fund +0.06% vs Agg (AGG) -0.02%
+  Loss from high-water mark: total 0.15% = rates +0.06% + credit +0.09%
+  Shadow (spread move since the mark): +0.18%  [IG +8bp, HY +29bp, EM +11bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-11-03 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-11-04 (9 trading days; high-water mark 2026-10-28)
+  Fund +0.63% vs Agg (AGG) +0.44%
+  Loss from high-water mark: total 0.03% = rates +0.05% + credit -0.02%
+  Shadow (spread move since the mark): +0.16%  [IG +7bp, HY +26bp, EM +10bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-11-04 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-11-05 (10 trading days; high-water mark 2026-10-28)
+  Fund +0.73% vs Agg (AGG) +0.69%
+  Loss from high-water mark: total 0.18% = rates +0.06% + credit +0.12%
+  Shadow (spread move since the mark): +0.11%  [IG +5bp, HY +18bp, EM +10bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-11-05 is not a Friday; formal triggers are evaluated at the Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-11-06 (11 trading days; high-water mark 2026-10-28)
+  Fund +0.65% vs Agg (AGG) +0.61%
+  Loss from high-water mark: total 0.19% = rates +0.12% + credit +0.07%
+  Shadow (spread move since the mark): +0.21%  [IG +7bp, HY +34bp, EM +14bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: no new stop-loss levels passed at the close of 2026-11-06.
+Stop-loss v3 status, 2026-10-23 to 2026-11-06 (11 trading days; high-water mark 2026-10-28)
+  Fund +0.65% vs Agg (AGG) +0.61%
+  Loss from high-water mark: total 0.19% = rates +0.12% + credit +0.07%
+  Shadow (spread move since the mark): +0.21%  [IG +7bp, HY +34bp, EM +14bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-06 already evaluated.
+Stop-loss v3 status, 2026-10-23 to 2026-11-06 (11 trading days; high-water mark 2026-10-28)
+  Fund +0.65% vs Agg (AGG) +0.61%
+  Loss from high-water mark: total 0.19% = rates +0.12% + credit +0.07%
+  Shadow (spread move since the mark): +0.21%  [IG +7bp, HY +34bp, EM +14bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-06 already evaluated.
+Stop-loss v3 status, 2026-10-23 to 2026-11-09 (12 trading days; high-water mark 2026-10-28)
+  Fund +0.74% vs Agg (AGG) +0.65%
+  Loss from high-water mark: total 0.13% = rates +0.07% + credit +0.06%
+  Shadow (spread move since the mark): +0.18%  [IG +7bp, HY +28bp, EM +12bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: latest close 2026-11-09 is not a Friday; formal triggers are evaluated at the Friday close.
+Traceback (most recent call last):
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 387, in <module>
+    result = run(args.since)
+             ^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 137, in run
+    yields = {m: fred(s, start_d) for m, s in YIELDS.items()}
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 137, in <dictcomp>
+    yields = {m: fred(s, start_d) for m, s in YIELDS.items()}
+                 ^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 83, in fred
+    r = _http.get(FRED, params={"id": series, "cosd": (start - dt.timedelta(days=10)).isoformat()})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 1053, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+Traceback (most recent call last):
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 387, in <module>
+    result = run(args.since)
+             ^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 137, in run
+    yields = {m: fred(s, start_d) for m, s in YIELDS.items()}
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 137, in <dictcomp>
+    yields = {m: fred(s, start_d) for m, s in YIELDS.items()}
+                 ^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/loss_tracker.py", line 83, in fred
+    r = _http.get(FRED, params={"id": series, "cosd": (start - dt.timedelta(days=10)).isoformat()})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 1053, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/Users/arsh/Desktop/jev/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+Stop-loss v3 status, 2026-10-23 to 2026-11-12 (15 trading days; high-water mark 2026-10-28)
+  Fund -0.28% vs Agg (AGG) -0.42%
+  Loss from high-water mark: total 0.08% = rates -0.04% + credit +0.12%
+  Shadow: unavailable this run (FRED spreads unreachable); the stages below don't depend on it
+  Stages: rates ok; credit ok; fund ok; shadow unavailable (FRED spreads unreachable)
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-06 already evaluated; next evaluation after the next Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-11-12 (15 trading days; high-water mark 2026-10-28)
+  Fund -0.28% vs Agg (AGG) -0.42%
+  Loss from high-water mark: total 0.08% = rates -0.04% + credit +0.12%
+  Shadow (spread move since the mark): +0.08%  [IG +4bp, HY +16bp, EM +2bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-06 already evaluated; next evaluation after the next Friday close.
+Stop-loss v3 status, 2026-10-23 to 2026-11-13 (16 trading days; high-water mark 2026-10-28)
+  Fund -0.40% vs Agg (AGG) -0.55%
+  Loss from high-water mark: total 0.06% = rates -0.05% + credit +0.11%
+  Shadow (spread move since the mark): +0.02%  [IG +3bp, HY +6bp, EM -3bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: VBIL, PENDING ACTIVITY (9.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-13 not evaluated: VBIL, PENDING ACTIVITY (9.1% of the book) missing from book.json `securities`. Add them and the next run evaluates this Friday.
+Stop-loss v3 status, 2026-10-23 to 2026-11-13 (16 trading days; high-water mark 2026-10-28)
+  Fund -0.40% vs Agg (AGG) -0.55%
+  Loss from high-water mark: total 0.06% = rates -0.05% + credit +0.11%
+  Shadow (spread move since the mark): +0.02%  [IG +3bp, HY +6bp, EM -3bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: VBIL, PENDING ACTIVITY (9.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-13 not evaluated: VBIL, PENDING ACTIVITY (9.1% of the book) missing from book.json `securities`. Add them and the next run evaluates this Friday.
+Stop-loss v3 status, 2026-10-23 to 2026-11-13 (16 trading days; high-water mark 2026-10-28)
+  Fund -0.40% vs Agg (AGG) -0.55%
+  Loss from high-water mark: total 0.06% = rates -0.05% + credit +0.11%
+  Shadow (spread move since the mark): +0.02%  [IG +3bp, HY +6bp, EM -3bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: VBIL, PENDING ACTIVITY (9.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-13 not evaluated: VBIL, PENDING ACTIVITY (9.1% of the book) missing from book.json `securities`. Add them and the next run evaluates this Friday.
+Stop-loss v3 status, 2026-10-23 to 2026-11-16 (17 trading days; high-water mark 2026-10-28)
+  Fund -0.43% vs Agg (AGG) -0.49%
+  Loss from high-water mark: total 0.17% = rates +0.01% + credit +0.15%
+  Shadow (spread move since the mark): +0.04%  [IG +3bp, HY +9bp, EM -1bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: VBIL, PENDING ACTIVITY (9.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-13 not evaluated: VBIL, PENDING ACTIVITY (9.1% of the book) missing from book.json `securities`. Add them and the next run evaluates this Friday.
+Stop-loss v3 status, 2026-10-23 to 2026-11-17 (18 trading days; high-water mark 2026-10-28)
+  Fund -0.39% vs Agg (AGG) -0.38%
+  Loss from high-water mark: total 0.23% = rates +0.05% + credit +0.18%
+  Shadow (spread move since the mark): +0.13%  [IG +4bp, HY +20bp, EM +4bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: VBIL, PENDING ACTIVITY (9.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-13 not evaluated: VBIL, PENDING ACTIVITY (9.1% of the book) missing from book.json `securities`. Add them and the next run evaluates this Friday.
+Stop-loss v3 status, 2026-10-23 to 2026-11-18 (19 trading days; high-water mark 2026-10-28)
+  Fund -0.17% vs Agg (AGG) -0.09%
+  Loss from high-water mark: total 0.30% = rates +0.05% + credit +0.25%
+  Shadow (spread move since the mark): +0.20%  [IG +6bp, HY +29bp, EM +9bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: VBIL, PENDING ACTIVITY (9.0% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-13 not evaluated: VBIL, PENDING ACTIVITY (9.1% of the book) missing from book.json `securities`. Add them and the next run evaluates this Friday.
+Stop-loss v3 status, 2026-10-23 to 2026-11-19 (20 trading days; high-water mark 2026-10-28)
+  Fund -0.24% vs Agg (AGG) -0.06%
+  Loss from high-water mark: total 0.40% = rates +0.07% + credit +0.33%
+  Shadow (spread move since the mark): +0.24%  [IG +7bp, HY +33bp, EM +11bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: VBIL, PENDING ACTIVITY (9.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations are placeholders; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-13 not evaluated: VBIL, PENDING ACTIVITY (9.1% of the book) missing from book.json `securities`. Add them and the next run evaluates this Friday.
+[2026-11-21T08:13:46] Synced book.json from the holdings sheet (Fidelity export Nov 18, 2026, 2:38 p.m. ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-20 (21 trading days; high-water mark 2026-10-28)
+  Fund +0.07% vs Agg (AGG) +0.55%
+  Loss from high-water mark: total 0.71% = rates +0.37% + credit +0.33%
+  Shadow (spread move since the mark): +0.24%  [IG +8bp, HY +38bp, EM +14bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: no new stop-loss levels passed at the close of 2026-11-13.
+Notify: no new stop-loss levels passed at the close of 2026-11-20.
+[2026-11-22T08:14:09] Sheet sync failed (Client error '400 Bad Request' for url 'https://doc-0o-1s-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/tdhjndkj1s6bvlu8kv17bic2ec/1795356835000/103058115171249874722/*/1ceKxjvUTZ4CEzPDdwcROR7w-OCEuZvRrR9eBK4uiqg0?format=csv&gid=2104534053'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400); using book.json as last synced 2026-11-21T15:29:24.
+Stop-loss v3 status, 2026-10-23 to 2026-11-20 (21 trading days; high-water mark 2026-10-28)
+  Fund +0.07% vs Agg (AGG) +0.55%
+  Loss from high-water mark: total 0.71% = rates +0.37% + credit +0.33%
+  Shadow (spread move since the mark): +0.24%  [IG +8bp, HY +38bp, EM +14bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-20 already evaluated; next evaluation after the next Friday close.
+[2026-11-23T08:11:33] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-20 (21 trading days; high-water mark 2026-10-28)
+  Fund +0.07% vs Agg (AGG) +0.55%
+  Loss from high-water mark: total 0.71% = rates +0.37% + credit +0.33%
+  Shadow (spread move since the mark): +0.24%  [IG +8bp, HY +38bp, EM +14bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-20 already evaluated; next evaluation after the next Friday close.
+[2026-11-24T08:05:53] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-23 (22 trading days; high-water mark 2026-10-28)
+  Fund +0.21% vs Agg (AGG) +0.65%
+  Loss from high-water mark: total 0.65% = rates +0.30% + credit +0.35%
+  Shadow (spread move since the mark): +0.40%  [IG +12bp, HY +62bp, EM +28bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-20 already evaluated; next evaluation after the next Friday close.
+[2026-11-25T08:05:02] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-24 (23 trading days; high-water mark 2026-10-28)
+  Fund +0.16% vs Agg (AGG) +0.59%
+  Loss from high-water mark: total 0.65% = rates +0.42% + credit +0.23%
+  Shadow (spread move since the mark): +0.33%  [IG +11bp, HY +49bp, EM +26bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-20 already evaluated; next evaluation after the next Friday close.
+[2026-11-26T08:12:20] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-25 (24 trading days; high-water mark 2026-10-28)
+  Fund +0.43% vs Agg (AGG) +0.97%
+  Loss from high-water mark: total 0.76% = rates +0.49% + credit +0.27%
+  Shadow (spread move since the mark): +0.38%  [IG +12bp, HY +58bp, EM +27bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-20 already evaluated; next evaluation after the next Friday close.
+[2026-11-27T08:05:03] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-25 (24 trading days; high-water mark 2026-10-28)
+  Fund +0.43% vs Agg (AGG) +0.97%
+  Loss from high-water mark: total 0.76% = rates +0.49% + credit +0.27%
+  Shadow (spread move since the mark): +0.38%  [IG +12bp, HY +58bp, EM +27bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-20 already evaluated; next evaluation after the next Friday close.
+[2026-11-28T08:02:18] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-27 (25 trading days; high-water mark 2026-10-28)
+  Fund +0.33% vs Agg (AGG) +0.65%
+  Loss from high-water mark: total 0.54% = rates +0.34% + credit +0.19%
+  Shadow (spread move since the mark): +0.42%  [IG +13bp, HY +63bp, EM +32bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: no new stop-loss levels passed at the close of 2026-11-27.
+[2026-11-29T08:14:26] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-27 (25 trading days; high-water mark 2026-10-28)
+  Fund +0.33% vs Agg (AGG) +0.65%
+  Loss from high-water mark: total 0.54% = rates +0.34% + credit +0.19%
+  Shadow (spread move since the mark): +0.42%  [IG +13bp, HY +63bp, EM +32bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-27 already evaluated; next evaluation after the next Friday close.
+[2026-11-30T08:05:19] Synced book.json from the holdings sheet (positions as of Nov 21, 2026 5:28 PM ET): 10 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-11-27 (25 trading days; high-water mark 2026-10-28)
+  Fund +0.33% vs Agg (AGG) +0.65%
+  Loss from high-water mark: total 0.54% = rates +0.34% + credit +0.19%
+  Shadow (spread move since the mark): +0.42%  [IG +13bp, HY +63bp, EM +32bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-11-27 already evaluated; next evaluation after the next Friday close.
+[2026-12-01T08:00:03] Synced book.json from the holdings sheet (positions as of Nov 30, 2026 3:11 PM ET): 21 positions; changes: LQD shares 730.327 -> 730.327
+[2026-12-01T08:28:49] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-02T08:03:35] Synced book.json from the holdings sheet (positions as of Nov 30, 2026 3:11 PM ET): 21 positions; changes: LQD shares 730.327 -> 730.327
+[2026-12-02T09:07:23] Data source unreachable after retries (HTTPStatusError: Client error '404 Not Found' for url 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page=&_format=csv'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404); nothing evaluated.
+[2026-12-03T08:09:41] Sheet layout problem (holdings add up to $893,044.59 but the sheet's Total portfolio says $902,239.87); using book.json as last synced 2026-12-02T12:14:40.
+[2026-12-03T09:59:50] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-04T08:00:46] Sheet layout problem (holdings add up to $881,399.40 but the sheet's Total portfolio says $902,905.44); using book.json as last synced 2026-12-02T12:14:40.
+Stop-loss v3 status, 2026-10-23 to 2026-12-04 (30 trading days; high-water mark 2026-10-28)
+  Fund -0.25% vs Agg (AGG) -0.01%
+  Loss from high-water mark: total 0.46% = rates +0.01% + credit +0.45%
+  Shadow (spread move since the mark): +0.13%  [IG +8bp, HY +34bp, EM +15bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-04 is today; evaluating after 6 pm New York time, once closing prices are final.
+[2026-12-05T08:04:28] Sheet layout problem (holdings add up to $883,487.99 but the sheet's Total portfolio says $904,994.04); using book.json as last synced 2026-12-02T12:14:40.
+Stop-loss v3 status, 2026-10-23 to 2026-12-04 (30 trading days; high-water mark 2026-10-28)
+  Fund -0.26% vs Agg (AGG) -0.04%
+  Loss from high-water mark: total 0.45% = rates +0.01% + credit +0.43%
+  Shadow (spread move since the mark): +0.14%  [IG +7bp, HY +34bp, EM +16bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: waiting for the Treasury's yields for Friday 2026-12-04; will evaluate on the next run.
+[2026-12-06T08:07:21] Sheet layout problem (holdings add up to $883,487.99 but the sheet's Total portfolio says $904,994.04); using book.json as last synced 2026-12-02T12:14:40.
+Stop-loss v3 status, 2026-10-23 to 2026-12-04 (30 trading days; high-water mark 2026-10-28)
+  Fund -0.26% vs Agg (AGG) -0.04%
+  Loss from high-water mark: total 0.45% = rates +0.01% + credit +0.43%
+  Shadow (spread move since the mark): +0.14%  [IG +7bp, HY +34bp, EM +16bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: waiting for the Treasury's yields for Friday 2026-12-04; will evaluate on the next run.
+[2026-12-07T08:00:41] Sheet layout problem (holdings add up to $883,487.99 but the sheet's Total portfolio says $904,994.04); using book.json as last synced 2026-12-02T12:14:40.
+[2026-12-07T12:20:24] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-08T08:05:53] Sheet layout problem (holdings add up to $883,391.58 but the sheet's Total portfolio says $904,897.58); using book.json as last synced 2026-12-02T12:14:40.
+[2026-12-08T09:19:52] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-09T08:06:10] Sheet layout problem (holdings add up to $883,143.91 but the sheet's Total portfolio says $904,649.92); using book.json as last synced 2026-12-02T12:14:40.
+[2026-12-09T08:08:47] Data source unreachable after retries (ReadTimeout: The read operation timed out); nothing evaluated.
+[2026-12-10T08:00:05] Sheet layout problem (holdings add up to $884,933.67 but the sheet's Total portfolio says $906,439.70); using book.json as last synced 2026-12-02T12:14:40.
+[2026-12-10T09:26:49] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-11T08:09:05] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; changes: MBB duration 5.7 -> 5.72; IEF duration 6.78 -> 6.93; TLH duration 2.92 -> 1158; SHY duration 1.76 -> 1.83; SPAXX shares 13693.8 -> 34297.8; HYG shares 1234.32 -> 1005.92; LQD shares 730.327 -> 227.461; auto-classified 125581GX0 as other/IG (confidence 0.25); added 125581GX0 (9 shares); auto-classified 90138FAC6 as other/IG (confidence 0.45); added 90138FAC6 (10 shares); auto-classified 69331CAJ7 as other/IG (confidence 0.26); added 69331CAJ7 (19 shares); auto-classified 210385AT7 as other/IG (confidence 0.24); added 210385AT7 (14 shares); JAAA duration 0.16 -> 0.14; JAAA shares 933.463 -> 622.309; DABS shares 314.818 -> 632.034
+Stop-loss v3 status, 2026-10-23 to 2026-12-11 (35 trading days; high-water mark 2026-10-28)
+  Fund +0.56% vs Agg (AGG) +1.13%
+  Loss from high-water mark: total 0.79% = rates -2.04% + credit +2.83%
+  Shadow (spread move since the mark): +0.18%  [IG +11bp, HY +62bp, EM +24bp]
+  Stages: rates ok; credit C1 REVIEW; fund ok; shadow ok
+  WARNING: 125581GX0, 34959EAB5, 90138FAC6, 143658AH5, 500255AN4, 778296AC7, 69331CAJ7, 210385AT7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (20.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-04 stop-loss check is on hold: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) can't be measured (no classification, duration or price).
+[2026-12-12T08:10:16] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-12-11 (35 trading days; high-water mark 2026-10-28)
+  Fund +0.47% vs Agg (AGG) +0.95%
+  Loss from high-water mark: total 0.70% = rates -3.55% + credit +4.25%
+  Shadow (spread move since the mark): +0.18%  [IG +11bp, HY +62bp, EM +24bp]
+  Stages: rates ok; credit C2 DE-RISK; fund ok; shadow ok
+  WARNING: 125581GX0, 34959EAB5, 90138FAC6, 143658AH5, 500255AN4, 778296AC7, 69331CAJ7, 210385AT7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (20.0% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-04 stop-loss check is on hold: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) can't be measured (no classification, duration or price).
+[2026-12-13T08:06:31] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; no changes
+[2026-12-13T16:29:05] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-14T08:05:56] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; no changes
+[2026-12-14T09:49:26] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-15T08:07:54] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; no changes
+[2026-12-15T10:37:48] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-16T08:00:18] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-12-16 (38 trading days; high-water mark 2026-10-28)
+  Fund +0.54% vs Agg (AGG) +1.08%
+  Loss from high-water mark: total 0.75% = rates +0.53% + credit +0.22%
+  Shadow (spread move since the mark): +0.18%  [IG +15bp, HY +71bp, EM +30bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: 125581GX0, 34959EAB5, 90138FAC6, 143658AH5, 500255AN4, 778296AC7, 69331CAJ7, 210385AT7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (20.0% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-04 stop-loss check is on hold: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) can't be measured (no classification, duration or price).
+[2026-12-17T08:14:48] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; changes: HYG shares 1005.92 -> 1005.92
+[2026-12-17T12:19:46] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-18T08:12:15] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; changes: HYG shares 1005.92 -> 1005.92; LQD shares 227.461 -> 227.461
+Stop-loss v3 status, 2026-10-23 to 2026-12-18 (40 trading days; high-water mark 2026-10-28)
+  Fund -0.01% vs Agg (AGG) +0.24%
+  Loss from high-water mark: total 0.48% = rates +0.19% + credit +0.28%
+  Shadow (spread move since the mark): +0.18%  [IG +17bp, HY +75bp, EM +32bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  WARNING: 125581GX0, 34959EAB5, 90138FAC6, 143658AH5, 500255AN4, 778296AC7, 69331CAJ7, 210385AT7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (20.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-04 stop-loss check is on hold: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) can't be measured (no classification, duration or price).
+[2026-12-19T08:04:53] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; changes: HYG shares 1005.92 -> 1005.92
+Stop-loss v3 status, 2026-10-23 to 2026-12-18 (40 trading days; high-water mark 2026-10-28)
+  Fund +0.26% vs Agg (AGG) +0.65%
+  Loss from high-water mark: total 0.61% = rates +0.19% + credit +0.41%
+  Shadow: unavailable this run (FRED spreads unreachable); the stages below don't depend on it
+  Stages: rates ok; credit ok; fund ok; shadow unavailable (FRED spreads unreachable)
+  WARNING: 125581GX0, 34959EAB5, 90138FAC6, 143658AH5, 500255AN4, 778296AC7, 69331CAJ7, 210385AT7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (20.1% of the book) have no entry in book.json and are left out; these figures don't cover the whole fund.
+  Sector levels: no team sleeves held (ETF book)
+  Position levels: no single-name bonds held
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-04 stop-loss check is on hold: 34959EAB5, 143658AH5, 500255AN4, 778296AC7, 031162DP2, 126650CX6, 15135BAT8, 25525PAB3, 404119CY3, 88033GDR8 (14.6% of the book) can't be measured (no classification, duration or price).
+[2026-12-20T08:03:32] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; no changes
+[2026-12-20T08:59:07] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.
+[2026-12-21T08:02:25] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 25 positions; no changes
+[2026-12-21T10:28:01] Data source unreachable after retries (ConnectError: [Errno 8] nodename nor servname provided, or not known); nothing evaluated.

@@ -1,0 +1,56 @@
+name: Book sync
+
+# Keeps book.json matching the holdings sheet. Every 6 hours, like the Mac job it replaces.
+on:
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: fund-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TZ: America/New_York
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Sync book.json from the holdings sheet
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          set -o pipefail
+          python sync_book.py 2>&1 | tee -a reports/sync.log
+      - name: Save state
+        if: always()
+        run: ci/push_state.sh "Book sync $(date '+%F %H:%M %Z')"
+      - name: Fail if the book is not updating
+        run: |
+          python - <<'PY'
+          import json, sys
+          state = json.load(open("reports/sync_state.json"))
+          book = json.load(open("book.json"))
+          problems = []
+          if state.get("failures", 0) >= 3:
+              problems.append(f"the sheet could not be read {state['failures']} times in a row")
+          if book.get("sheet_problem"):
+              problems.append(f"sheet problem: {book['sheet_problem']}")
+          if book.get("unmapped"):
+              problems.append("holdings that cannot be measured: " + ", ".join(u["symbol"] for u in book["unmapped"]))
+          if problems:
+              sys.exit("book.json needs attention: " + "; ".join(problems))
+          PY

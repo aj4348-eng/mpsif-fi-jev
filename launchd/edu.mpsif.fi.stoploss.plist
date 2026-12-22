@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- MPSIF FI: every day at 8:00, run the stop-loss v3 loss tracker. It emails the whole fund only when
+       the latest close is a Friday not yet evaluated and a level has newly been passed.
+       Mailer settings (MONITOR_MAILER_*) come from ~/.zshrc. -->
+  <key>Label</key>
+  <string>edu.mpsif.fi.stoploss</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>-c</string>
+    <string>source ~/.zshrc >/dev/null 2>&amp;1; cd /Users/arsh/Desktop/jev &amp;&amp; exec .venv/bin/python loss_tracker.py --notify --send</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>8</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/arsh/Desktop/jev/reports/stoploss.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/arsh/Desktop/jev/reports/stoploss.log</string>
+</dict>
+</plist>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- MPSIF FI: update book.json from the holdings Google Sheet every 6 hours and at login. The 8:00 AM
+       stop-loss job also syncs, and book.py and monitor.py sync when run. Sync only; sends no email.
+       Loads ~/.zshrc so new holdings can be classified with Jev (OPENROUTER_API_KEY). -->
+  <key>Label</key>
+  <string>edu.mpsif.fi.syncbook</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>-c</string>
+    <string>source ~/.zshrc >/dev/null 2>&amp;1; cd /Users/arsh/Desktop/jev &amp;&amp; exec .venv/bin/python sync_book.py</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>21600</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/arsh/Desktop/jev/reports/sync.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/arsh/Desktop/jev/reports/sync.log</string>
+</dict>
+</plist>

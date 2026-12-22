@@ -1,0 +1,866 @@
+[
+ {
+  "ticker": "OXY",
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "form": "8-K",
+  "filed": "2026-10-13",
+  "accession": "0001628280-26-065586",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "IG",
+  "chars": 11484,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 1.45,
+  "impact_confidence": 0.62,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.03,
+   "guidance_cut": 0.14,
+   "weaker_results": 0.3,
+   "liquidity_stress": 0.04,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.04,
+   "kill_0": 0.03
+  },
+  "kill_criteria": [
+   "Oxy announces a debt-funded acquisition or a cut to its debt-reduction target"
+  ],
+  "input_tokens": 3750,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "OXY",
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "form": "8-K",
+  "filed": "2026-08-05",
+  "accession": "0001628280-26-053377",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "IG",
+  "chars": 52060,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 0.1,
+  "impact_confidence": 0.93,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.23,
+   "debt_funded_acquisition": 0.03,
+   "new_debt": 0.08,
+   "guidance_cut": 0.08,
+   "weaker_results": 0.08,
+   "liquidity_stress": 0.05,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.93,
+   "kill_0": 0.04
+  },
+  "kill_criteria": [
+   "Oxy announces a debt-funded acquisition or a cut to its debt-reduction target"
+  ],
+  "input_tokens": 23549,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "RIG",
+  "company": "Transocean Ltd.",
+  "form": "8-K",
+  "filed": "2026-10-19",
+  "accession": "0001451505-26-000077",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "HY",
+  "chars": 7065,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "other",
+  "event_confidence": 1.0,
+  "impact": 0.35,
+  "impact_confidence": 0.72,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.02,
+   "debt_funded_acquisition": 0.03,
+   "new_debt": 0.03,
+   "guidance_cut": 0.04,
+   "weaker_results": 0.17,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.03,
+   "kill_0": 0.04,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Transocean cannot refinance or extend debt maturing within 18 months",
+   "Rig contract cancellations or backlog decline large enough to threaten liquidity"
+  ],
+  "input_tokens": 3045,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "RIG",
+  "company": "Transocean Ltd.",
+  "form": "8-K",
+  "filed": "2026-10-15",
+  "accession": "0001451505-26-000075",
+  "items": [
+   "1.01",
+   "2.03",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Energy",
+  "bucket": "HY",
+  "chars": 10157,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [
+   "covenant_issue (credit-positive deal)"
+  ],
+  "item_flags": [],
+  "event_type": "debt_financing",
+  "event_confidence": 1.0,
+  "impact": 0.34,
+  "impact_confidence": 0.72,
+  "nouls": {
+   "covenant_issue": 0.84,
+   "debt_funded_payout_or_lbo": 0.06,
+   "debt_funded_acquisition": 0.12,
+   "new_debt": 0.93,
+   "guidance_cut": 0.04,
+   "weaker_results": 0.15,
+   "liquidity_stress": 0.06,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.96,
+   "kill_0": 0.14,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Transocean cannot refinance or extend debt maturing within 18 months",
+   "Rig contract cancellations or backlog decline large enough to threaten liquidity"
+  ],
+  "input_tokens": 3707,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CVS",
+  "company": "CVS HEALTH Corp",
+  "form": "8-K",
+  "filed": "2026-08-17",
+  "accession": "0001193125-26-354096",
+  "items": [
+   "5.02",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "IG",
+  "chars": 8411,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [
+   "5.02 officer or director change"
+  ],
+  "event_type": "leadership_change",
+  "event_confidence": 1.0,
+  "impact": 1.05,
+  "impact_confidence": 0.95,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.03,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.1,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.04,
+   "credit_positive_deleveraging": 0.08,
+   "kill_0": 0.04
+  },
+  "kill_criteria": [
+   "CVS abandons deleveraging toward its target leverage or funds a large acquisition with debt"
+  ],
+  "input_tokens": 3215,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CVS",
+  "company": "CVS HEALTH Corp",
+  "form": "8-K",
+  "filed": "2026-08-05",
+  "accession": "0000064803-26-000097",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "IG",
+  "chars": 46757,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [
+   "debt_funded_payout_or_lbo"
+  ],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 0.15,
+  "impact_confidence": 0.88,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.31,
+   "debt_funded_acquisition": 0.04,
+   "new_debt": 0.1,
+   "guidance_cut": 0.02,
+   "weaker_results": 0.03,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.04,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.71,
+   "kill_0": 0.08
+  },
+  "kill_criteria": [
+   "CVS abandons deleveraging toward its target leverage or funds a large acquisition with debt"
+  ],
+  "input_tokens": 15705,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CYH",
+  "company": "COMMUNITY HEALTH SYSTEMS INC",
+  "form": "8-K",
+  "filed": "2026-07-22",
+  "accession": "0001193125-26-312454",
+  "items": [
+   "2.02",
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "HY",
+  "chars": 56193,
+  "action": "REVIEW",
+  "hits": [
+   "weaker_results"
+  ],
+  "unsure": [
+   "guidance_cut"
+  ],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 1.87,
+  "impact_confidence": 0.03,
+  "nouls": {
+   "covenant_issue": 0.05,
+   "debt_funded_payout_or_lbo": 0.2,
+   "debt_funded_acquisition": 0.04,
+   "new_debt": 0.12,
+   "guidance_cut": 0.53,
+   "weaker_results": 0.94,
+   "liquidity_stress": 0.11,
+   "default_or_distress": 0.03,
+   "auditor_or_reporting_issue": 0.04,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.94,
+   "kill_0": 0.16,
+   "kill_1": 0.27
+  },
+  "kill_criteria": [
+   "Community Health Systems reports declining same-store admissions together with weaker cash flow",
+   "Hospital divestiture proceeds are not used to repay debt"
+  ],
+  "input_tokens": 16871,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CYH",
+  "company": "COMMUNITY HEALTH SYSTEMS INC",
+  "form": "8-K",
+  "filed": "2026-06-01",
+  "accession": "0001193125-26-251540",
+  "items": [
+   "2.01",
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Healthcare",
+  "bucket": "HY",
+  "chars": 19822,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [
+   "kill_1",
+   "weaker_results"
+  ],
+  "item_flags": [],
+  "event_type": "m_and_a",
+  "event_confidence": 1.0,
+  "impact": 1.79,
+  "impact_confidence": 0.53,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.03,
+   "new_debt": 0.04,
+   "guidance_cut": 0.06,
+   "weaker_results": 0.47,
+   "liquidity_stress": 0.06,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.11,
+   "kill_0": 0.06,
+   "kill_1": 0.63
+  },
+  "kill_criteria": [
+   "Community Health Systems reports declining same-store admissions together with weaker cash flow",
+   "Hospital divestiture proceeds are not used to repay debt"
+  ],
+  "input_tokens": 6557,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "TGT",
+  "company": "TARGET CORP",
+  "form": "8-K",
+  "filed": "2026-08-19",
+  "accession": "0000027419-26-000034",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "IG",
+  "chars": 27827,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 0.29,
+  "impact_confidence": 0.77,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.16,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.1,
+   "guidance_cut": 0.04,
+   "weaker_results": 0.03,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.01,
+   "auditor_or_reporting_issue": 0.04,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.59,
+   "kill_0": 0.03
+  },
+  "kill_criteria": [
+   "Target cuts full-year guidance because of weaker comparable sales"
+  ],
+  "input_tokens": 9994,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "TGT",
+  "company": "TARGET CORP",
+  "form": "8-K",
+  "filed": "2026-08-14",
+  "accession": "0000027419-26-000032",
+  "items": [
+   "1.01",
+   "1.02",
+   "2.03",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "IG",
+  "chars": 4114,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "debt_financing",
+  "event_confidence": 1.0,
+  "impact": 1.04,
+  "impact_confidence": 0.93,
+  "nouls": {
+   "covenant_issue": 0.07,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.79,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.12,
+   "liquidity_stress": 0.04,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.05,
+   "kill_0": 0.01
+  },
+  "kill_criteria": [
+   "Target cuts full-year guidance because of weaker comparable sales"
+  ],
+  "input_tokens": 2285,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "M",
+  "company": "Macy's, Inc.",
+  "form": "8-K",
+  "filed": "2026-09-10",
+  "accession": "0001628280-26-061217",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "HY",
+  "chars": 28291,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 0.16,
+  "impact_confidence": 0.88,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.3,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.14,
+   "guidance_cut": 0.02,
+   "weaker_results": 0.03,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.52,
+   "kill_0": 0.04,
+   "kill_1": 0.03
+  },
+  "kill_criteria": [
+   "Macy's pursues a leveraged buyout or sale-leaseback that adds debt",
+   "Macy's lowers full-year sales or margin guidance"
+  ],
+  "input_tokens": 9558,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "M",
+  "company": "Macy's, Inc.",
+  "form": "8-K",
+  "filed": "2026-06-03",
+  "accession": "0001628280-26-040037",
+  "items": [
+   "2.02",
+   "9.01"
+  ],
+  "sleeve": "Consumer / Retail",
+  "bucket": "HY",
+  "chars": 23637,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 0.34,
+  "impact_confidence": 0.72,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.17,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.07,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.07,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.04,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.34,
+   "kill_0": 0.04,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Macy's pursues a leveraged buyout or sale-leaseback that adds debt",
+   "Macy's lowers full-year sales or margin guidance"
+  ],
+  "input_tokens": 7918,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "JPM",
+  "company": "JPMORGAN CHASE & CO",
+  "form": "8-K",
+  "filed": "2026-10-20",
+  "accession": "0001193125-26-426704",
+  "items": [
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "IG",
+  "chars": 1696,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "debt_financing",
+  "event_confidence": 1.0,
+  "impact": 1.13,
+  "impact_confidence": 0.89,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.93,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.09,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.01,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.03,
+   "kill_0": 0.02
+  },
+  "kill_criteria": [
+   "JPMorgan reports a sharp rise in credit card charge-offs or a large unexpected loss"
+  ],
+  "input_tokens": 1835,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "JPM",
+  "company": "JPMORGAN CHASE & CO",
+  "form": "8-K",
+  "filed": "2026-10-13",
+  "accession": "0001628280-26-065616",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "IG",
+  "chars": 2680,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 1.0,
+  "impact": 1.01,
+  "impact_confidence": 0.99,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.03,
+   "guidance_cut": 0.09,
+   "weaker_results": 0.25,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.03,
+   "kill_0": 0.05
+  },
+  "kill_criteria": [
+   "JPMorgan reports a sharp rise in credit card charge-offs or a large unexpected loss"
+  ],
+  "input_tokens": 1992,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "OMF",
+  "company": "OneMain Holdings, Inc.",
+  "form": "8-K",
+  "filed": "2026-08-20",
+  "accession": "0001140361-26-033889",
+  "items": [
+   "1.01",
+   "2.03",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "HY",
+  "chars": 5965,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "debt_financing",
+  "event_confidence": 1.0,
+  "impact": 1.46,
+  "impact_confidence": 0.57,
+  "nouls": {
+   "covenant_issue": 0.09,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.91,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.13,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.03,
+   "kill_0": 0.03,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "OneMain reports rising net charge-offs or delinquencies above its guidance range",
+   "OneMain loses access to funding or its warehouse facilities are reduced"
+  ],
+  "input_tokens": 3031,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "OMF",
+  "company": "OneMain Holdings, Inc.",
+  "form": "8-K",
+  "filed": "2026-08-07",
+  "accession": "0001140361-26-031876",
+  "items": [
+   "1.01",
+   "9.01"
+  ],
+  "sleeve": "Financials",
+  "bucket": "HY",
+  "chars": 3105,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "debt_financing",
+  "event_confidence": 1.0,
+  "impact": 1.31,
+  "impact_confidence": 0.66,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.09,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.85,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.14,
+   "liquidity_stress": 0.03,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.07,
+   "kill_0": 0.02,
+   "kill_1": 0.05
+  },
+  "kill_criteria": [
+   "OneMain reports rising net charge-offs or delinquencies above its guidance range",
+   "OneMain loses access to funding or its warehouse facilities are reduced"
+  ],
+  "input_tokens": 2122,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "ORCL",
+  "company": "ORACLE CORP",
+  "form": "8-K",
+  "filed": "2026-09-14",
+  "accession": "0001193125-26-389753",
+  "items": [
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "IG",
+  "chars": 3100,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "other",
+  "event_confidence": 0.91,
+  "impact": 1.03,
+  "impact_confidence": 0.97,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.02,
+   "debt_funded_acquisition": 0.01,
+   "new_debt": 0.02,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.07,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.02,
+   "credit_positive_deleveraging": 0.02,
+   "kill_0": 0.03
+  },
+  "kill_criteria": [
+   "Oracle issues large amounts of new debt to fund data-center capex or buybacks, raising leverage"
+  ],
+  "input_tokens": 2124,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "ORCL",
+  "company": "ORACLE CORP",
+  "form": "8-K",
+  "filed": "2026-09-10",
+  "accession": "0001193125-26-387905",
+  "items": [
+   "2.02",
+   "8.01",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "IG",
+  "chars": 34434,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "earnings_results",
+  "event_confidence": 0.96,
+  "impact": 0.95,
+  "impact_confidence": 0.52,
+  "nouls": {
+   "covenant_issue": 0.04,
+   "debt_funded_payout_or_lbo": 0.19,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.22,
+   "guidance_cut": 0.13,
+   "weaker_results": 0.06,
+   "liquidity_stress": 0.04,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.03,
+   "senior_exec_departure": 0.03,
+   "credit_positive_deleveraging": 0.63,
+   "kill_0": 0.1
+  },
+  "kill_criteria": [
+   "Oracle issues large amounts of new debt to fund data-center capex or buybacks, raising leverage"
+  ],
+  "input_tokens": 12200,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CHTR",
+  "company": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "form": "8-K",
+  "filed": "2026-10-19",
+  "accession": "0001091667-26-000060",
+  "items": [
+   "7.01",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "HY",
+  "chars": 1331,
+  "action": "LOG",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [],
+  "event_type": "other",
+  "event_confidence": 0.49,
+  "impact": 1.08,
+  "impact_confidence": 0.93,
+  "nouls": {
+   "covenant_issue": 0.07,
+   "debt_funded_payout_or_lbo": 0.08,
+   "debt_funded_acquisition": 0.08,
+   "new_debt": 0.08,
+   "guidance_cut": 0.06,
+   "weaker_results": 0.27,
+   "liquidity_stress": 0.04,
+   "default_or_distress": 0.04,
+   "auditor_or_reporting_issue": 0.05,
+   "senior_exec_departure": 0.11,
+   "credit_positive_deleveraging": 0.06,
+   "kill_0": 0.03,
+   "kill_1": 0.05
+  },
+  "kill_criteria": [
+   "Charter reports accelerating broadband subscriber losses",
+   "Charter raises its leverage target or adds debt for buybacks above its target range"
+  ],
+  "input_tokens": 1714,
+  "model": "typesafe/jev-1.14-20261014"
+ },
+ {
+  "ticker": "CHTR",
+  "company": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "form": "8-K",
+  "filed": "2026-10-13",
+  "accession": "0001140361-26-039336",
+  "items": [
+   "5.02",
+   "9.01"
+  ],
+  "sleeve": "Media & Technology",
+  "bucket": "HY",
+  "chars": 4871,
+  "action": "CHECK",
+  "hits": [],
+  "unsure": [],
+  "item_flags": [
+   "5.02 officer or director change"
+  ],
+  "event_type": "leadership_change",
+  "event_confidence": 1.0,
+  "impact": 1.15,
+  "impact_confidence": 0.88,
+  "nouls": {
+   "covenant_issue": 0.03,
+   "debt_funded_payout_or_lbo": 0.03,
+   "debt_funded_acquisition": 0.02,
+   "new_debt": 0.03,
+   "guidance_cut": 0.03,
+   "weaker_results": 0.12,
+   "liquidity_stress": 0.02,
+   "default_or_distress": 0.02,
+   "auditor_or_reporting_issue": 0.02,
+   "senior_exec_departure": 0.05,
+   "credit_positive_deleveraging": 0.02,
+   "kill_0": 0.03,
+   "kill_1": 0.04
+  },
+  "kill_criteria": [
+   "Charter reports accelerating broadband subscriber losses",
+   "Charter raises its leverage target or adds debt for buybacks above its target range"
+  ],
+  "input_tokens": 2730,
+  "model": "typesafe/jev-1.14-20261014"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "ticker": "OXY",
+  "sleeve": "Energy",
+  "bucket": "IG",
+  "form": "10-K",
+  "filed": "2026-02-18",
+  "business_durability": 1.6,
+  "financial_policy": 2.97,
+  "liquidity": 1.73,
+  "refinancing_risk": 0.06,
+  "event_risk": 1.01,
+  "min_confidence": 0.44,
+  "leverage_target": 0.62,
+  "going_concern": 0.03,
+  "composite": 74.3
+ }
+]
