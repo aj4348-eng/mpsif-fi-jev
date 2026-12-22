@@ -259,8 +259,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239465/ishares-mbs-etf",
       "shares": 2002.421,
-      "market_value": 181539.49,
-      "price": 90.66
+      "market_value": 181719.71,
+      "price": 90.75
     },
     {
       "symbol": "IEF",
@@ -271,8 +271,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239456/ishares-short-maturity-bond-etf",
       "shares": 675.028,
-      "market_value": 61238.54,
-      "price": 90.72
+      "market_value": 61258.79,
+      "price": 90.75
     },
     {
       "symbol": "TLH",
@@ -295,8 +295,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239452/",
       "shares": 1381.199,
-      "market_value": 111946.18,
-      "price": 81.05
+      "market_value": 111973.8,
+      "price": 81.07
     },
     {
       "symbol": "VBIL",
@@ -343,8 +343,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf-hyg",
       "shares": 1005.922,
-      "market_value": 76611.03,
-      "price": 76.16
+      "market_value": 76560.72,
+      "price": 76.11
     },
     {
       "symbol": "LQD",
@@ -354,9 +354,9 @@
       "duration": 7.58,
       "duration_as_of": "12/15/2026",
       "duration_source": "https://www.blackrock.com/us/individual/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf-lqd",
-      "shares": 227.461,
-      "market_value": 23421.67,
-      "price": 102.97
+      "shares": 227.4611,
+      "market_value": 23414.83,
+      "price": 102.94
     },
     {
       "symbol": "125581GX0",
@@ -473,8 +473,8 @@
       "duration_source": "https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3820.pdf",
       "hy_share_source": "Vanguard VWOB fact sheet (F3820), distribution by credit quality as of 9/30/2026: BB 24.5% + B 13.8% + CCC or lower 3.0%; IG AA 9.5% + A 20.9% + BBB 28.2%",
       "shares": 996.813,
-      "market_value": 62181.19,
-      "price": 62.38
+      "market_value": 62201.13,
+      "price": 62.4
     },
     {
       "symbol": "JAAA",
@@ -485,8 +485,8 @@
       "duration_as_of": "12/21/2026",
       "duration_source": "https://www.janushenderson.com/en-us/advisor/product/jaaa-aaa-clo-etf/",
       "shares": 622.309,
-      "market_value": 31370.6,
-      "price": 50.41
+      "market_value": 31383.04,
+      "price": 50.43
     },
     {
       "symbol": "DABS",
@@ -585,7 +585,7 @@
     }
   ],
   "unmapped": [],
-  "synced_at": "2026-12-21T23:15:44",
+  "synced_at": "2026-12-22T09:39:03",
   "stoploss": {
     "_note": "Stop-loss v3 loss thresholds (relative to the Agg, % of the fund). hwm_start = adoption date; losses are measured from the high-water mark since then.",
     "hwm_start": "2026-10-23",
