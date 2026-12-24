@@ -502,8 +502,8 @@
       "duration": 1.8,
       "duration_as_of": "11/30/2026",
       "shares": 632.034,
-      "market_value": 31462.65,
-      "price": 49.78
+      "market_value": 31450.01,
+      "price": 49.76
     },
     {
       "symbol": "031162DP2",
@@ -585,7 +585,7 @@
     }
   ],
   "unmapped": [],
-  "synced_at": "2026-12-24T13:23:50",
+  "synced_at": "2026-12-24T18:15:36",
   "stoploss": {
     "_note": "Stop-loss v3 loss thresholds (relative to the Agg, % of the fund). hwm_start = adoption date; losses are measured from the high-water mark since then.",
     "hwm_start": "2026-10-23",
