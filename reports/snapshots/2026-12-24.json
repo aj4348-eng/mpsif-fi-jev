@@ -1,15 +1,15 @@
 {
  "date": "2026-12-24",
- "taken_at": "2026-12-24T09:26:14",
+ "taken_at": "2026-12-24T13:23:52",
  "positions": [
   {
    "symbol": "MBB",
    "shares": 2002.421,
-   "market_value": 181879.9,
+   "market_value": 181919.95,
    "sections": [
     "MBS"
    ],
-   "price": 90.83,
+   "price": 90.85,
    "duration": 5.66,
    "avg_cost": 89.76,
    "description": "Listed under MBS in the holdings sheet"
@@ -17,11 +17,11 @@
   {
    "symbol": "IEF",
    "shares": 675.028,
-   "market_value": 61258.79,
+   "market_value": 61245.29,
    "sections": [
     "US Treasuries"
    ],
-   "price": 90.75,
+   "price": 90.73,
    "duration": 6.9,
    "avg_cost": 89.42,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -29,11 +29,11 @@
   {
    "symbol": "TLH",
    "shares": 286.522,
-   "market_value": 27016.16,
+   "market_value": 26996.1,
    "sections": [
     "US Treasuries"
    ],
-   "price": 94.29,
+   "price": 94.22,
    "duration": 11.55,
    "avg_cost": 92.22,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -41,11 +41,11 @@
   {
    "symbol": "SHY",
    "shares": 1381.199,
-   "market_value": 111987.61,
+   "market_value": 112056.67,
    "sections": [
     "US Treasuries"
    ],
-   "price": 81.08,
+   "price": 81.13,
    "duration": 1.8,
    "avg_cost": 81.28,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -53,11 +53,11 @@
   {
    "symbol": "VBIL",
    "shares": 1086.381,
-   "market_value": 82000.04,
+   "market_value": 82021.77,
    "sections": [
     "US Treasuries"
    ],
-   "price": 75.48,
+   "price": 75.5,
    "duration": 0.1,
    "avg_cost": 75.63,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -87,13 +87,13 @@
   {
    "symbol": "HYG",
    "shares": 1005.922,
-   "market_value": 76651.26,
+   "market_value": 76822.26,
    "sections": [
     "Financials",
     "Technology",
     "Energy"
    ],
-   "price": 76.2,
+   "price": 76.37,
    "duration": 3.13,
    "avg_cost": 77.27,
    "description": "Listed under Financials, Technology, Energy in the holdings sheet"
@@ -101,13 +101,13 @@
   {
    "symbol": "LQD",
    "shares": 227.461,
-   "market_value": 23435.32,
+   "market_value": 23437.57,
    "sections": [
     "Financials",
     "Technology",
     "Energy"
    ],
-   "price": 103.03,
+   "price": 103.04,
    "duration": 7.58,
    "avg_cost": 104.0,
    "description": "Listed under Financials, Technology, Energy in the holdings sheet"
@@ -211,11 +211,11 @@
   {
    "symbol": "VWOB",
    "shares": 996.813,
-   "market_value": 62250.97,
+   "market_value": 62310.78,
    "sections": [
     "EM"
    ],
-   "price": 62.45,
+   "price": 62.51,
    "duration": 6.4,
    "avg_cost": 64.01,
    "description": "Listed under EM in the holdings sheet"
@@ -223,11 +223,11 @@
   {
    "symbol": "JAAA",
    "shares": 622.309,
-   "market_value": 31376.82,
+   "market_value": 31401.71,
    "sections": [
     "Structured Products"
    ],
-   "price": 50.42,
+   "price": 50.46,
    "duration": 0.12,
    "avg_cost": 50.55,
    "description": "Listed under Structured Products in the holdings sheet"
@@ -235,11 +235,11 @@
   {
    "symbol": "DABS",
    "shares": 632.034,
-   "market_value": 31418.41,
+   "market_value": 31462.65,
    "sections": [
     "Structured Products"
    ],
-   "price": 49.71,
+   "price": 49.78,
    "duration": 1.8,
    "avg_cost": 49.72,
    "description": "Listed under Structured Products in the holdings sheet"
