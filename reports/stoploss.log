@@ -636,3 +636,14 @@ Stop-loss v3 status, 2026-10-23 to 2026-12-24 (44 trading days; high-water mark 
   Note: priced from the sheet (price only, no accrued): 031162DP2, 125581GX0, 126650CX6, 143658AH5, 15135BAT8, 210385AT7, 25525PAB3, 34959EAB5, 404119CY3, 500255AN4, 69331CAJ7, 778296AC7, 88033GDR8, 90138FAC6.
   Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
 Notify: Friday 2026-12-18 already evaluated; next evaluation after the next Friday close.
+[2026-12-25T13:25:18] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 26 positions; no changes
+Stop-loss v3 status, 2026-10-23 to 2026-12-24 (44 trading days; high-water mark 2026-10-28)
+  Fund +0.25% vs Agg (AGG) +0.49%
+  Loss from high-water mark: total 0.47% = rates +0.07% + credit +0.39%
+  Shadow (spread move since the mark): +0.19%  [IG +10bp, HY +41bp, EM +23bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: Media & Technology 0.34% vs L1 4.0% -> ok; Energy 0.39% vs L1 9.0% -> ok; Consumer / Retail 0.68% vs L1 2.5% -> ok; Financials 0.0% vs L1 5.0% -> ok; Healthcare 0.36% vs L1 4.0% -> ok
+  Position levels: 125581GX0 0.0% vs peer -> ok; 34959EAB5 0.08% vs peer -> ok; 90138FAC6 0.89% vs peer -> ok; 143658AH5 0.61% vs peer -> ok; 500255AN4 2.08% vs peer -> ok; 778296AC7 0.04% vs peer -> ok; 69331CAJ7 0.89% vs peer -> ok; 210385AT7 0.0% vs peer -> ok; 031162DP2 0.04% vs peer -> ok; 126650CX6 0.06% vs peer -> ok; 15135BAT8 0.89% vs peer -> ok; 25525PAB3 0.0% vs peer -> ok; 404119CY3 0.05% vs peer -> ok; 88033GDR8 1.15% vs peer -> ok
+  Note: priced from the sheet (price only, no accrued): 031162DP2, 125581GX0, 126650CX6, 143658AH5, 15135BAT8, 210385AT7, 25525PAB3, 34959EAB5, 404119CY3, 500255AN4, 69331CAJ7, 778296AC7, 88033GDR8, 90138FAC6.
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-18 already evaluated; next evaluation after the next Friday close.
