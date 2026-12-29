@@ -259,8 +259,8 @@
       "duration_as_of": "12/28/2026",
       "duration_source": "https://www.ishares.com/us/products/239465/ishares-mbs-etf",
       "shares": 2002.421,
-      "market_value": 181539.49,
-      "price": 90.66
+      "market_value": 181499.44,
+      "price": 90.64
     },
     {
       "symbol": "IEF",
@@ -283,8 +283,8 @@
       "duration_as_of": "12/28/2026",
       "duration_source": "https://www.ishares.com/us/products/239453/ishares-10-20-year-treasury-bond-etf",
       "shares": 286.522,
-      "market_value": 26918.74,
-      "price": 93.95
+      "market_value": 26921.61,
+      "price": 93.96
     },
     {
       "symbol": "SHY",
@@ -307,8 +307,8 @@
       "duration_as_of": "10/31/2026",
       "duration_source": "https://fund-docs.vanguard.com/FV042.pdf",
       "shares": 1086.381,
-      "market_value": 82054.36,
-      "price": 75.53
+      "market_value": 82043.49,
+      "price": 75.52
     },
     {
       "symbol": "SPAXX",
@@ -473,8 +473,8 @@
       "duration_source": "https://workplace.vanguard.com/assets/corp/fund_communications/pdf_publish/us-products/fact-sheet/F3820.pdf",
       "hy_share_source": "Vanguard VWOB fact sheet (F3820), distribution by credit quality as of 9/30/2026: BB 24.5% + B 13.8% + CCC or lower 3.0%; IG AA 9.5% + A 20.9% + BBB 28.2%",
       "shares": 996.813,
-      "market_value": 62131.35,
-      "price": 62.33
+      "market_value": 62151.29,
+      "price": 62.35
     },
     {
       "symbol": "JAAA",
@@ -585,7 +585,7 @@
     }
   ],
   "unmapped": [],
-  "synced_at": "2026-12-29T14:41:13",
+  "synced_at": "2026-12-29T15:29:10",
   "stoploss": {
     "_note": "Stop-loss v3 loss thresholds (relative to the Agg, % of the fund). hwm_start = adoption date; losses are measured from the high-water mark since then.",
     "hwm_start": "2026-10-23",
