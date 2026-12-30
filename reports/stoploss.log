@@ -691,3 +691,14 @@ Stop-loss v3 status, 2026-10-23 to 2026-12-29 (46 trading days; high-water mark 
   Note: priced from the sheet (price only, no accrued): 031162DP2, 125581GX0, 126650CX6, 143658AH5, 15135BAT8, 210385AT7, 25525PAB3, 34959EAB5, 404119CY3, 500255AN4, 69331CAJ7, 778296AC7, 88033GDR8, 90138FAC6.
   Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
 Notify: Friday 2026-12-18 already evaluated; next evaluation after the next Friday close.
+[2026-12-30T14:07:51] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 26 positions; changes: HYG shares 1005.92 -> 1005.92
+Stop-loss v3 status, 2026-10-23 to 2026-12-30 (47 trading days; high-water mark 2026-10-28)
+  Fund +0.10% vs Agg (AGG) +0.32%
+  Loss from high-water mark: total 0.44% = rates -0.02% + credit +0.46%
+  Shadow (spread move since the mark): +0.16%  [IG +10bp, HY +37bp, EM +22bp]
+  Stages: rates ok; credit ok; fund ok; shadow ok
+  Sector levels: Media & Technology 0.01% vs L1 4.0% -> ok; Energy 0.06% vs L1 9.0% -> ok; Consumer / Retail 0.35% vs L1 2.5% -> ok; Financials 0.0% vs L1 5.0% -> ok; Healthcare 0.03% vs L1 4.0% -> ok
+  Position levels: 125581GX0 0.0% vs peer -> ok; 34959EAB5 0.0% vs peer -> ok; 90138FAC6 0.54% vs peer -> ok; 143658AH5 0.26% vs peer -> ok; 500255AN4 1.73% vs peer -> ok; 778296AC7 0.0% vs peer -> ok; 69331CAJ7 0.54% vs peer -> ok; 210385AT7 0.0% vs peer -> ok; 031162DP2 0.0% vs peer -> ok; 126650CX6 0.0% vs peer -> ok; 15135BAT8 0.54% vs peer -> ok; 25525PAB3 0.0% vs peer -> ok; 404119CY3 0.0% vs peer -> ok; 88033GDR8 0.8% vs peer -> ok
+  Note: priced from the sheet (price only, no accrued): 031162DP2, 125581GX0, 126650CX6, 143658AH5, 15135BAT8, 210385AT7, 25525PAB3, 34959EAB5, 404119CY3, 500255AN4, 69331CAJ7, 778296AC7, 88033GDR8, 90138FAC6.
+  Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
+Notify: Friday 2026-12-18 already evaluated; next evaluation after the next Friday close.
