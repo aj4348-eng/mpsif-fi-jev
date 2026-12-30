@@ -1,15 +1,15 @@
 {
  "date": "2026-12-30",
- "taken_at": "2026-12-30T14:07:52",
+ "taken_at": "2026-12-30T14:55:05",
  "positions": [
   {
    "symbol": "MBB",
    "shares": 2002.421,
-   "market_value": 181359.27,
+   "market_value": 181419.34,
    "sections": [
     "MBS"
    ],
-   "price": 90.57,
+   "price": 90.6,
    "duration": 5.67,
    "avg_cost": 89.76,
    "description": "Listed under MBS in the holdings sheet"
@@ -17,11 +17,11 @@
   {
    "symbol": "IEF",
    "shares": 675.028,
-   "market_value": 61144.04,
+   "market_value": 61164.29,
    "sections": [
     "US Treasuries"
    ],
-   "price": 90.58,
+   "price": 90.61,
    "duration": 6.88,
    "avg_cost": 89.42,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -29,11 +29,11 @@
   {
    "symbol": "TLH",
    "shares": 286.522,
-   "market_value": 26895.82,
+   "market_value": 26907.28,
    "sections": [
     "US Treasuries"
    ],
-   "price": 93.87,
+   "price": 93.91,
    "duration": 11.51,
    "avg_cost": 92.22,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -41,11 +41,11 @@
   {
    "symbol": "SHY",
    "shares": 1381.199,
-   "market_value": 112111.92,
+   "market_value": 112125.73,
    "sections": [
     "US Treasuries"
    ],
-   "price": 81.17,
+   "price": 81.18,
    "duration": 1.78,
    "avg_cost": 81.28,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -86,28 +86,28 @@
   },
   {
    "symbol": "HYG",
-   "shares": 1005.9221,
-   "market_value": 76550.67,
+   "shares": 1005.922,
+   "market_value": 76510.44,
    "sections": [
     "Financials",
     "Technology",
     "Energy"
    ],
-   "price": 76.1,
+   "price": 76.06,
    "duration": 3.09,
    "avg_cost": 77.27,
    "description": "Listed under Financials, Technology, Energy in the holdings sheet"
   },
   {
    "symbol": "LQD",
-   "shares": 227.461,
-   "market_value": 23355.7,
+   "shares": 227.4609,
+   "market_value": 23367.07,
    "sections": [
     "Financials",
     "Technology",
     "Energy"
    ],
-   "price": 102.68,
+   "price": 102.73,
    "duration": 7.54,
    "avg_cost": 104.0,
    "description": "Listed under Financials, Technology, Energy in the holdings sheet"
@@ -211,11 +211,11 @@
   {
    "symbol": "VWOB",
    "shares": 996.813,
-   "market_value": 61991.8,
+   "market_value": 62001.77,
    "sections": [
     "EM"
    ],
-   "price": 62.19,
+   "price": 62.2,
    "duration": 6.4,
    "avg_cost": 64.01,
    "description": "Listed under EM in the holdings sheet"
