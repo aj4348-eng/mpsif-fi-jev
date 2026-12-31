@@ -1,15 +1,15 @@
 {
  "date": "2026-12-31",
- "taken_at": "2026-12-31T14:36:14",
+ "taken_at": "2026-12-31T15:15:11",
  "positions": [
   {
    "symbol": "MBB",
    "shares": 2002.421,
-   "market_value": 179497.02,
+   "market_value": 179537.07,
    "sections": [
     "MBS"
    ],
-   "price": 89.64,
+   "price": 89.66,
    "duration": 5.67,
    "avg_cost": 89.76,
    "description": "Listed under MBS in the holdings sheet"
@@ -17,11 +17,11 @@
   {
    "symbol": "IEF",
    "shares": 675.028,
-   "market_value": 60550.01,
+   "market_value": 60556.76,
    "sections": [
     "US Treasuries"
    ],
-   "price": 89.7,
+   "price": 89.71,
    "duration": 6.88,
    "avg_cost": 89.42,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -29,11 +29,11 @@
   {
    "symbol": "TLH",
    "shares": 286.522,
-   "market_value": 26517.61,
+   "market_value": 26514.75,
    "sections": [
     "US Treasuries"
    ],
-   "price": 92.55,
+   "price": 92.54,
    "duration": 11.51,
    "avg_cost": 92.22,
    "description": "Listed under US Treasuries in the holdings sheet"
@@ -87,13 +87,13 @@
   {
    "symbol": "HYG",
    "shares": 1005.922,
-   "market_value": 76138.23,
+   "market_value": 76118.13,
    "sections": [
     "Financials",
     "Technology",
     "Energy"
    ],
-   "price": 75.69,
+   "price": 75.67,
    "duration": 3.09,
    "avg_cost": 77.27,
    "description": "Listed under Financials, Technology, Energy in the holdings sheet"
@@ -101,13 +101,13 @@
   {
    "symbol": "LQD",
    "shares": 227.461,
-   "market_value": 23110.03,
+   "market_value": 23112.31,
    "sections": [
     "Financials",
     "Technology",
     "Energy"
    ],
-   "price": 101.6,
+   "price": 101.61,
    "duration": 7.54,
    "avg_cost": 104.0,
    "description": "Listed under Financials, Technology, Energy in the holdings sheet"
@@ -211,11 +211,11 @@
   {
    "symbol": "VWOB",
    "shares": 996.813,
-   "market_value": 61403.68,
+   "market_value": 61423.62,
    "sections": [
     "EM"
    ],
-   "price": 61.6,
+   "price": 61.62,
    "duration": 6.4,
    "avg_cost": 64.01,
    "description": "Listed under EM in the holdings sheet"
