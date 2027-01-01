@@ -713,3 +713,6 @@ Stop-loss v3 status, 2026-10-23 to 2026-12-31 (48 trading days; high-water mark 
   Note: priced from the sheet (price only, no accrued): 031162DP2, 125581GX0, 126650CX6, 143658AH5, 15135BAT8, 210385AT7, 25525PAB3, 34959EAB5, 404119CY3, 500255AN4, 69331CAJ7, 778296AC7, 88033GDR8, 90138FAC6.
   Approximate: durations come from the holdings sheet; rates use a duration-matched point on the curve, not full key rates.
 Notify: Friday 2026-12-18 already evaluated; next evaluation after the next Friday close.
+[2027-01-01T14:31:22] Synced book.json from the holdings sheet (positions as of Dec 10, 2026 4:51 PM ET): 26 positions; no changes
+[2027-01-01T14:32:34] Data source unreachable after retries (HTTPStatusError: Client error '404 Not Found' for url 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404); nothing evaluated.
